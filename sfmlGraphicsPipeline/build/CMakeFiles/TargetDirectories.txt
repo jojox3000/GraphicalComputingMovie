@@ -1,0 +1,3 @@
+/home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sfmlGraphicsPipeline/build/CMakeFiles/SFML_GRAPHICS_PIPELINE.dir
+/home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sfmlGraphicsPipeline/build/CMakeFiles/edit_cache.dir
+/home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sfmlGraphicsPipeline/build/CMakeFiles/rebuild_cache.dir

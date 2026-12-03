@@ -1,0 +1,13 @@
+/home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sampleProject/build/CMakeFiles/demo_cubemap_blurring.dir
+/home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sampleProject/build/CMakeFiles/demo_environment_lighting.dir
+/home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sampleProject/build/CMakeFiles/demo_moving_lights.dir
+/home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sampleProject/build/CMakeFiles/demo_nonrigid.dir
+/home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sampleProject/build/CMakeFiles/practical1.dir
+/home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sampleProject/build/CMakeFiles/practical2.dir
+/home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sampleProject/build/CMakeFiles/practical3.dir
+/home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sampleProject/build/CMakeFiles/practical4.dir
+/home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sampleProject/build/CMakeFiles/practical5.dir
+/home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sampleProject/build/CMakeFiles/practical6.dir
+/home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sampleProject/build/CMakeFiles/practical7.dir
+/home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sampleProject/build/CMakeFiles/edit_cache.dir
+/home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sampleProject/build/CMakeFiles/rebuild_cache.dir
