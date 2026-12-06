@@ -1,4 +1,4 @@
-#include <Viewer.hpp>
+    #include <Viewer.hpp>
 #include <ShaderProgram.hpp>
 
 #include <lighting/LightedMeshRenderable.hpp>

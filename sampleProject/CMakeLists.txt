@@ -87,6 +87,7 @@ elseif(APPLE)
     message("APPLE platform not handled")
 endif()
 
+include_directories(${CMAKE_CURRENT_SOURCE_DIR}/extlib  )
 
 find_package(OpenGL REQUIRED)
 

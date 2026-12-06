@@ -57,10 +57,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sampleProject
+CMAKE_SOURCE_DIR = /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sampleProject/build
+CMAKE_BINARY_DIR = /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -87,9 +87,9 @@ rebuild_cache/fast: rebuild_cache
 
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sampleProject/build/CMakeFiles /home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sampleProject/build//CMakeFiles/progress.marks
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build//CMakeFiles/progress.marks
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sampleProject/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
@@ -258,6 +258,19 @@ practical7: cmake_check_build_system
 practical7/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical7.dir/build.make CMakeFiles/practical7.dir/build
 .PHONY : practical7/fast
+
+#=============================================================================
+# Target rules for targets named scene_test
+
+# Build rule for target.
+scene_test: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 scene_test
+.PHONY : scene_test
+
+# fast build rule for target.
+scene_test/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene_test.dir/build.make CMakeFiles/scene_test.dir/build
+.PHONY : scene_test/fast
 
 demo_cubemap_blurring.o: demo_cubemap_blurring.cpp.o
 .PHONY : demo_cubemap_blurring.o
@@ -523,6 +536,30 @@ practical7.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical7.dir/build.make CMakeFiles/practical7.dir/practical7.cpp.s
 .PHONY : practical7.cpp.s
 
+scene_test.o: scene_test.cpp.o
+.PHONY : scene_test.o
+
+# target to build an object file
+scene_test.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene_test.dir/build.make CMakeFiles/scene_test.dir/scene_test.cpp.o
+.PHONY : scene_test.cpp.o
+
+scene_test.i: scene_test.cpp.i
+.PHONY : scene_test.i
+
+# target to preprocess a source file
+scene_test.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene_test.dir/build.make CMakeFiles/scene_test.dir/scene_test.cpp.i
+.PHONY : scene_test.cpp.i
+
+scene_test.s: scene_test.cpp.s
+.PHONY : scene_test.s
+
+# target to generate assembly for a file
+scene_test.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene_test.dir/build.make CMakeFiles/scene_test.dir/scene_test.cpp.s
+.PHONY : scene_test.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -542,6 +579,7 @@ help:
 	@echo "... practical5"
 	@echo "... practical6"
 	@echo "... practical7"
+	@echo "... scene_test"
 	@echo "... demo_cubemap_blurring.o"
 	@echo "... demo_cubemap_blurring.i"
 	@echo "... demo_cubemap_blurring.s"
@@ -575,6 +613,9 @@ help:
 	@echo "... practical7.o"
 	@echo "... practical7.i"
 	@echo "... practical7.s"
+	@echo "... scene_test.o"
+	@echo "... scene_test.i"
+	@echo "... scene_test.s"
 .PHONY : help
 
 

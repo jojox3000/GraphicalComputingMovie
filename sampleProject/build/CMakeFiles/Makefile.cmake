@@ -7,7 +7,7 @@ set(CMAKE_DEPENDS_GENERATOR "Unix Makefiles")
 # The top level Makefile was generated from the following files:
 set(CMAKE_MAKEFILE_DEPENDS
   "CMakeCache.txt"
-  "/home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sampleProject/CMakeLists.txt"
+  "/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/CMakeLists.txt"
   "CMakeFiles/3.28.3/CMakeCCompiler.cmake"
   "CMakeFiles/3.28.3/CMakeCXXCompiler.cmake"
   "CMakeFiles/3.28.3/CMakeSystem.cmake"
@@ -58,4 +58,5 @@ set(CMAKE_DEPEND_INFO_FILES
   "CMakeFiles/practical5.dir/DependInfo.cmake"
   "CMakeFiles/practical6.dir/DependInfo.cmake"
   "CMakeFiles/practical7.dir/DependInfo.cmake"
+  "CMakeFiles/scene_test.dir/DependInfo.cmake"
   )

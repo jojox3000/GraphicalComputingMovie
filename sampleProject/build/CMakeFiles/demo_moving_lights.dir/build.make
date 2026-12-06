@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sampleProject
+CMAKE_SOURCE_DIR = /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sampleProject/build
+CMAKE_BINARY_DIR = /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build
 
 # Include any dependencies generated for this target.
 include CMakeFiles/demo_moving_lights.dir/depend.make
@@ -70,18 +70,18 @@ include CMakeFiles/demo_moving_lights.dir/progress.make
 include CMakeFiles/demo_moving_lights.dir/flags.make
 
 CMakeFiles/demo_moving_lights.dir/demo_moving_lights.cpp.o: CMakeFiles/demo_moving_lights.dir/flags.make
-CMakeFiles/demo_moving_lights.dir/demo_moving_lights.cpp.o: /home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sampleProject/demo_moving_lights.cpp
+CMakeFiles/demo_moving_lights.dir/demo_moving_lights.cpp.o: /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/demo_moving_lights.cpp
 CMakeFiles/demo_moving_lights.dir/demo_moving_lights.cpp.o: CMakeFiles/demo_moving_lights.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sampleProject/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/demo_moving_lights.dir/demo_moving_lights.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/demo_moving_lights.dir/demo_moving_lights.cpp.o -MF CMakeFiles/demo_moving_lights.dir/demo_moving_lights.cpp.o.d -o CMakeFiles/demo_moving_lights.dir/demo_moving_lights.cpp.o -c /home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sampleProject/demo_moving_lights.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/demo_moving_lights.dir/demo_moving_lights.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/demo_moving_lights.dir/demo_moving_lights.cpp.o -MF CMakeFiles/demo_moving_lights.dir/demo_moving_lights.cpp.o.d -o CMakeFiles/demo_moving_lights.dir/demo_moving_lights.cpp.o -c /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/demo_moving_lights.cpp
 
 CMakeFiles/demo_moving_lights.dir/demo_moving_lights.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/demo_moving_lights.dir/demo_moving_lights.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sampleProject/demo_moving_lights.cpp > CMakeFiles/demo_moving_lights.dir/demo_moving_lights.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/demo_moving_lights.cpp > CMakeFiles/demo_moving_lights.dir/demo_moving_lights.cpp.i
 
 CMakeFiles/demo_moving_lights.dir/demo_moving_lights.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/demo_moving_lights.dir/demo_moving_lights.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sampleProject/demo_moving_lights.cpp -o CMakeFiles/demo_moving_lights.dir/demo_moving_lights.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/demo_moving_lights.cpp -o CMakeFiles/demo_moving_lights.dir/demo_moving_lights.cpp.s
 
 # Object files for target demo_moving_lights
 demo_moving_lights_OBJECTS = \
@@ -92,17 +92,17 @@ demo_moving_lights_EXTERNAL_OBJECTS =
 
 demo_moving_lights: CMakeFiles/demo_moving_lights.dir/demo_moving_lights.cpp.o
 demo_moving_lights: CMakeFiles/demo_moving_lights.dir/build.make
-demo_moving_lights: /home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sampleProject/../sfmlGraphicsPipeline/build/libSFML_GRAPHICS_PIPELINE.a
-demo_moving_lights: /home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sampleProject/../sfmlGraphicsPipeline/extlib/SFML-2.6.2/lib/libsfml-system.so
-demo_moving_lights: /home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sampleProject/../sfmlGraphicsPipeline/extlib/SFML-2.6.2/lib/libsfml-window.so
-demo_moving_lights: /home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sampleProject/../sfmlGraphicsPipeline/extlib/SFML-2.6.2/lib/libsfml-graphics.so
+demo_moving_lights: /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/../sfmlGraphicsPipeline/build/libSFML_GRAPHICS_PIPELINE.a
+demo_moving_lights: /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/../sfmlGraphicsPipeline/extlib/SFML-2.6.2/lib/libsfml-system.so
+demo_moving_lights: /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/../sfmlGraphicsPipeline/extlib/SFML-2.6.2/lib/libsfml-window.so
+demo_moving_lights: /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/../sfmlGraphicsPipeline/extlib/SFML-2.6.2/lib/libsfml-graphics.so
 demo_moving_lights: /usr/lib/x86_64-linux-gnu/libGLEW.so
-demo_moving_lights: /home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sampleProject/../sfmlGraphicsPipeline/extlib/freetype-2.5.5/build/libfreetype.a
-demo_moving_lights: /home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sampleProject/../sfmlGraphicsPipeline/extlib/tinyobjloader/build/libtinyobjloader.a
+demo_moving_lights: /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/../sfmlGraphicsPipeline/extlib/freetype-2.5.5/build/libfreetype.a
+demo_moving_lights: /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/../sfmlGraphicsPipeline/extlib/tinyobjloader/build/libtinyobjloader.a
 demo_moving_lights: /usr/lib/x86_64-linux-gnu/libGL.so
 demo_moving_lights: /usr/lib/x86_64-linux-gnu/libGLU.so
 demo_moving_lights: CMakeFiles/demo_moving_lights.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sampleProject/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX executable demo_moving_lights"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX executable demo_moving_lights"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/demo_moving_lights.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -114,6 +114,6 @@ CMakeFiles/demo_moving_lights.dir/clean:
 .PHONY : CMakeFiles/demo_moving_lights.dir/clean
 
 CMakeFiles/demo_moving_lights.dir/depend:
-	cd /home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sampleProject/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sampleProject /home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sampleProject /home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sampleProject/build /home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sampleProject/build /home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sampleProject/build/CMakeFiles/demo_moving_lights.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles/demo_moving_lights.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/demo_moving_lights.dir/depend
 
