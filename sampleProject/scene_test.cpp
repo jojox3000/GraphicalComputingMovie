@@ -120,8 +120,14 @@ void initialize_scene( Viewer& viewer, std::vector<MeshData>& scene )
 //        }
         if (!mesh.keyframes.empty()){
             for (const KeyframeData& keyframe : mesh.keyframes){
-                MeshMap.at(mesh.name)->addGlobalTransformKeyframe(
-                    GeometricTransformation(axisCorrection*keyframe.translation,axisCorrection*keyframe.rotation,keyframe.scale),keyframe.time);
+                if (mesh.parent_name == ""){
+                    MeshMap.at(mesh.name)->addGlobalTransformKeyframe(
+                        GeometricTransformation(axisCorrection*keyframe.translation,axisCorrection*keyframe.rotation,keyframe.scale),keyframe.time);
+                }else{
+                    MeshMap.at(mesh.name)->addGlobalTransformKeyframe(
+                        GeometricTransformation(keyframe.translation,keyframe.rotation,keyframe.scale),keyframe.time);
+                }
+               
             }
         }
         
