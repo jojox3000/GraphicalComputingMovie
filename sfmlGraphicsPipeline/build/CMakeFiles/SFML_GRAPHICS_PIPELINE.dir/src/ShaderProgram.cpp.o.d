@@ -1,5 +1,5 @@
 CMakeFiles/SFML_GRAPHICS_PIPELINE.dir/src/ShaderProgram.cpp.o: \
- /home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sfmlGraphicsPipeline/src/ShaderProgram.cpp \
+ /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sfmlGraphicsPipeline/src/ShaderProgram.cpp \
  /usr/include/stdc-predef.h /usr/include/c++/13/algorithm \
  /usr/include/c++/13/bits/stl_algobase.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
@@ -163,12 +163,12 @@ CMakeFiles/SFML_GRAPHICS_PIPELINE.dir/src/ShaderProgram.cpp.o: \
  /usr/include/c++/13/bits/stl_vector.h \
  /usr/include/c++/13/bits/stl_bvector.h \
  /usr/include/c++/13/bits/vector.tcc \
- /home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sfmlGraphicsPipeline/extlib/glew-1.13.0/include/GL/glew.h \
+ /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sfmlGraphicsPipeline/extlib/glew-1.13.0/include/GL/glew.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h /usr/include/stdint.h \
  /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
  /usr/include/x86_64-linux-gnu/bits/stdint-least.h /usr/include/GL/glu.h \
  /usr/include/GL/gl.h \
- /home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sfmlGraphicsPipeline/src/./../include/ShaderProgram.hpp \
+ /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sfmlGraphicsPipeline/src/./../include/ShaderProgram.hpp \
  /usr/include/c++/13/memory \
  /usr/include/c++/13/bits/stl_raw_storage_iter.h \
  /usr/include/c++/13/bits/align.h /usr/include/c++/13/bit \
@@ -189,5 +189,5 @@ CMakeFiles/SFML_GRAPHICS_PIPELINE.dir/src/ShaderProgram.cpp.o: \
  /usr/include/c++/13/bits/hashtable_policy.h \
  /usr/include/c++/13/bits/enable_special_members.h \
  /usr/include/c++/13/bits/erase_if.h \
- /home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sfmlGraphicsPipeline/src/./../include/log.hpp \
- /home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sfmlGraphicsPipeline/src/./../include/gl_helper.hpp
+ /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sfmlGraphicsPipeline/src/./../include/log.hpp \
+ /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sfmlGraphicsPipeline/src/./../include/gl_helper.hpp

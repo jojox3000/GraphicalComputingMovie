@@ -1,8 +1,8 @@
 CMakeFiles/SFML_GRAPHICS_PIPELINE.dir/src/gl_helper.cpp.o: \
- /home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sfmlGraphicsPipeline/src/gl_helper.cpp \
+ /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sfmlGraphicsPipeline/src/gl_helper.cpp \
  /usr/include/stdc-predef.h \
- /home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sfmlGraphicsPipeline/src/./../include/gl_helper.hpp \
- /home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sfmlGraphicsPipeline/src/./../include/log.hpp \
+ /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sfmlGraphicsPipeline/src/./../include/gl_helper.hpp \
+ /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sfmlGraphicsPipeline/src/./../include/log.hpp \
  /usr/include/c++/13/iostream /usr/include/c++/13/bits/requires_hosted.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
@@ -147,7 +147,7 @@ CMakeFiles/SFML_GRAPHICS_PIPELINE.dir/src/gl_helper.cpp.o: \
  /usr/include/c++/13/bits/basic_ios.tcc \
  /usr/include/c++/13/bits/ostream.tcc /usr/include/c++/13/istream \
  /usr/include/c++/13/bits/istream.tcc /usr/include/c++/13/ctime \
- /home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sfmlGraphicsPipeline/extlib/glew-1.13.0/include/GL/glew.h \
+ /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sfmlGraphicsPipeline/extlib/glew-1.13.0/include/GL/glew.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h /usr/include/stdint.h \
  /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
  /usr/include/x86_64-linux-gnu/bits/stdint-least.h /usr/include/GL/glu.h \

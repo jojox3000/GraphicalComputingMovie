@@ -1,7 +1,7 @@
 CMakeFiles/SFML_GRAPHICS_PIPELINE.dir/src/dynamics/Collision.cpp.o: \
- /home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sfmlGraphicsPipeline/src/dynamics/Collision.cpp \
+ /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sfmlGraphicsPipeline/src/dynamics/Collision.cpp \
  /usr/include/stdc-predef.h \
- /home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sfmlGraphicsPipeline/src/dynamics/./../../include/dynamics/Collision.hpp \
+ /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sfmlGraphicsPipeline/src/dynamics/./../../include/dynamics/Collision.hpp \
  /usr/include/c++/13/memory /usr/include/c++/13/bits/memoryfwd.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \

@@ -9,6 +9,7 @@
 /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles/practical5.dir
 /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles/practical6.dir
 /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles/practical7.dir
+/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles/scene1.dir
 /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles/scene_test.dir
 /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles/edit_cache.dir
 /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles/rebuild_cache.dir

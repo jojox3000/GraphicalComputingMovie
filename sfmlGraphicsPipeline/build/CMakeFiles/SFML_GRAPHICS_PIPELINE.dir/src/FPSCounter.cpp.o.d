@@ -1,7 +1,7 @@
 CMakeFiles/SFML_GRAPHICS_PIPELINE.dir/src/FPSCounter.cpp.o: \
- /home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sfmlGraphicsPipeline/src/FPSCounter.cpp \
+ /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sfmlGraphicsPipeline/src/FPSCounter.cpp \
  /usr/include/stdc-predef.h \
- /home/teliau/Documents/INSA/S7/IG/Squelette_TP_2026/sfmlGraphicsPipeline/src/./../include/FPSCounter.hpp \
+ /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sfmlGraphicsPipeline/src/./../include/FPSCounter.hpp \
  /usr/include/c++/13/chrono /usr/include/c++/13/bits/requires_hosted.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \

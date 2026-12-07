@@ -1,0 +1,13 @@
+# Blender 5.3.0 MTL File: 'scene1.blend'
+# www.blender.org
+
+newmtl traffic_barricade
+Ns 10.000005
+Ka 1.000000 1.000000 1.000000
+Kd 0.588000 0.588000 0.588000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 1
+map_Bump /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/blender_files/decor/traffic_barricade_obj/traffic_barricade/C:/Users/hunte/OneDrive/Desktop/traffic_barricade/textures/traffic_barricade_Normal.png

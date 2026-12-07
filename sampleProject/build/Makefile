@@ -260,6 +260,19 @@ practical7/fast:
 .PHONY : practical7/fast
 
 #=============================================================================
+# Target rules for targets named scene1
+
+# Build rule for target.
+scene1: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 scene1
+.PHONY : scene1
+
+# fast build rule for target.
+scene1/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1.dir/build.make CMakeFiles/scene1.dir/build
+.PHONY : scene1/fast
+
+#=============================================================================
 # Target rules for targets named scene_test
 
 # Build rule for target.
@@ -536,6 +549,30 @@ practical7.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical7.dir/build.make CMakeFiles/practical7.dir/practical7.cpp.s
 .PHONY : practical7.cpp.s
 
+scene1.o: scene1.cpp.o
+.PHONY : scene1.o
+
+# target to build an object file
+scene1.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1.dir/build.make CMakeFiles/scene1.dir/scene1.cpp.o
+.PHONY : scene1.cpp.o
+
+scene1.i: scene1.cpp.i
+.PHONY : scene1.i
+
+# target to preprocess a source file
+scene1.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1.dir/build.make CMakeFiles/scene1.dir/scene1.cpp.i
+.PHONY : scene1.cpp.i
+
+scene1.s: scene1.cpp.s
+.PHONY : scene1.s
+
+# target to generate assembly for a file
+scene1.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1.dir/build.make CMakeFiles/scene1.dir/scene1.cpp.s
+.PHONY : scene1.cpp.s
+
 scene_test.o: scene_test.cpp.o
 .PHONY : scene_test.o
 
@@ -579,6 +616,7 @@ help:
 	@echo "... practical5"
 	@echo "... practical6"
 	@echo "... practical7"
+	@echo "... scene1"
 	@echo "... scene_test"
 	@echo "... demo_cubemap_blurring.o"
 	@echo "... demo_cubemap_blurring.i"
@@ -613,6 +651,9 @@ help:
 	@echo "... practical7.o"
 	@echo "... practical7.i"
 	@echo "... practical7.s"
+	@echo "... scene1.o"
+	@echo "... scene1.i"
+	@echo "... scene1.s"
 	@echo "... scene_test.o"
 	@echo "... scene_test.i"
 	@echo "... scene_test.s"
