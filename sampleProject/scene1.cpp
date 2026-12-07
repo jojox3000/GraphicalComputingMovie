@@ -133,8 +133,9 @@ void initialize_scene( Viewer& viewer, std::vector<MeshData>& scene )
             cube = std::make_shared<LightedMeshRenderable>(
                 phong_shader, all_positions[0], all_normals[0], colors, materials[0]);
             for (int i = 1 ; i < n_object ; ++i){
-                cube = std::make_shared<LightedMeshRenderable>(
-                    phong_shader, all_positions[i], all_normals[i], colors, materials[i]);      
+                LightedMeshRenderablePtr part = std::make_shared<LightedMeshRenderable>(
+                    phong_shader, all_positions[i], all_normals[i], colors, materials[i]);
+                HierarchicalRenderable::addChild(cube, part);
             }
 
             const glm::mat4 importedTransform = GeometricTransformation(mesh.translation, mesh.rotation, mesh.scale).toMatrix();
