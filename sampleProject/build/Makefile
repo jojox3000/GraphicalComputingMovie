@@ -273,6 +273,32 @@ scene1/fast:
 .PHONY : scene1/fast
 
 #=============================================================================
+# Target rules for targets named scene1_1
+
+# Build rule for target.
+scene1_1: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 scene1_1
+.PHONY : scene1_1
+
+# fast build rule for target.
+scene1_1/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1_1.dir/build.make CMakeFiles/scene1_1.dir/build
+.PHONY : scene1_1/fast
+
+#=============================================================================
+# Target rules for targets named scene1_2
+
+# Build rule for target.
+scene1_2: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 scene1_2
+.PHONY : scene1_2
+
+# fast build rule for target.
+scene1_2/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1_2.dir/build.make CMakeFiles/scene1_2.dir/build
+.PHONY : scene1_2/fast
+
+#=============================================================================
 # Target rules for targets named scene_test
 
 # Build rule for target.
@@ -573,6 +599,54 @@ scene1.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1.dir/build.make CMakeFiles/scene1.dir/scene1.cpp.s
 .PHONY : scene1.cpp.s
 
+scene1_1.o: scene1_1.cpp.o
+.PHONY : scene1_1.o
+
+# target to build an object file
+scene1_1.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1_1.dir/build.make CMakeFiles/scene1_1.dir/scene1_1.cpp.o
+.PHONY : scene1_1.cpp.o
+
+scene1_1.i: scene1_1.cpp.i
+.PHONY : scene1_1.i
+
+# target to preprocess a source file
+scene1_1.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1_1.dir/build.make CMakeFiles/scene1_1.dir/scene1_1.cpp.i
+.PHONY : scene1_1.cpp.i
+
+scene1_1.s: scene1_1.cpp.s
+.PHONY : scene1_1.s
+
+# target to generate assembly for a file
+scene1_1.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1_1.dir/build.make CMakeFiles/scene1_1.dir/scene1_1.cpp.s
+.PHONY : scene1_1.cpp.s
+
+scene1_2.o: scene1_2.cpp.o
+.PHONY : scene1_2.o
+
+# target to build an object file
+scene1_2.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1_2.dir/build.make CMakeFiles/scene1_2.dir/scene1_2.cpp.o
+.PHONY : scene1_2.cpp.o
+
+scene1_2.i: scene1_2.cpp.i
+.PHONY : scene1_2.i
+
+# target to preprocess a source file
+scene1_2.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1_2.dir/build.make CMakeFiles/scene1_2.dir/scene1_2.cpp.i
+.PHONY : scene1_2.cpp.i
+
+scene1_2.s: scene1_2.cpp.s
+.PHONY : scene1_2.s
+
+# target to generate assembly for a file
+scene1_2.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1_2.dir/build.make CMakeFiles/scene1_2.dir/scene1_2.cpp.s
+.PHONY : scene1_2.cpp.s
+
 scene_test.o: scene_test.cpp.o
 .PHONY : scene_test.o
 
@@ -617,6 +691,8 @@ help:
 	@echo "... practical6"
 	@echo "... practical7"
 	@echo "... scene1"
+	@echo "... scene1_1"
+	@echo "... scene1_2"
 	@echo "... scene_test"
 	@echo "... demo_cubemap_blurring.o"
 	@echo "... demo_cubemap_blurring.i"
@@ -654,6 +730,12 @@ help:
 	@echo "... scene1.o"
 	@echo "... scene1.i"
 	@echo "... scene1.s"
+	@echo "... scene1_1.o"
+	@echo "... scene1_1.i"
+	@echo "... scene1_1.s"
+	@echo "... scene1_2.o"
+	@echo "... scene1_2.i"
+	@echo "... scene1_2.s"
 	@echo "... scene_test.o"
 	@echo "... scene_test.i"
 	@echo "... scene_test.s"

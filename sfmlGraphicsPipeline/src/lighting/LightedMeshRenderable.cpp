@@ -44,7 +44,16 @@ void LightedMeshRenderable::do_draw()
 {
     //Send material uniform to GPU
     Material::sendToGPU(m_shaderProgram, m_material);
+    const bool transparent = m_material != nullptr && m_material->alpha() < 1.0f;
+    if (transparent)
+    {
+        glcheck(glDepthMask(GL_FALSE));
+    }
     MeshRenderable::do_draw();
+    if (transparent)
+    {
+        glcheck(glDepthMask(GL_TRUE));
+    }
 }
 
 const MaterialPtr & LightedMeshRenderable::getMaterial() const

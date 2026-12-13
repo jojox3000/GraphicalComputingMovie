@@ -10,6 +10,7 @@ struct Material
     vec3 diffuse;
     vec3 specular;
     float shininess;
+    float alpha;
 };
 
 struct DirectionalLight
@@ -178,5 +179,5 @@ void main()
         tmpColor += computeSpotLight(spotLight[i], surfel_to_camera);
 
     vec4 textureColor = texture(texSampler, surfel_texCoord);
-    outColor = textureColor*vec4(tmpColor,1.0);
+    outColor = textureColor*vec4(tmpColor, material.alpha);
 }

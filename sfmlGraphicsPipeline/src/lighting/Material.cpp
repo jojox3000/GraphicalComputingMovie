@@ -10,6 +10,7 @@ Material::Material()
     m_diffuse = glm::vec3(0.0,0.0,0.0);
     m_specular = glm::vec3(0.0,0.0,0.0);
     m_shininess = 0.0;
+    m_alpha = 1.0;
 }
 
 Material::Material(const glm::vec3& ambient, const glm::vec3& diffuse, const glm::vec3& specular, const float &shininess)
@@ -18,6 +19,16 @@ Material::Material(const glm::vec3& ambient, const glm::vec3& diffuse, const glm
     m_diffuse = diffuse;
     m_specular = specular;
     m_shininess = shininess;
+    m_alpha = 1.0f;
+}
+
+Material::Material(const glm::vec3& ambient, const glm::vec3& diffuse, const glm::vec3& specular, const float &shininess, const float &alpha)
+{
+    m_ambient = ambient;
+    m_diffuse = diffuse;
+    m_specular = specular;
+    m_shininess = shininess;
+    m_alpha = glm::clamp(alpha, 0.0f, 1.0f);
 }
 
 Material::Material(const Material& material)
@@ -26,6 +37,7 @@ Material::Material(const Material& material)
     m_diffuse = material.m_diffuse;
     m_specular = material.m_specular;
     m_shininess = material.m_shininess;
+    m_alpha = material.m_alpha;
 }
 
 const glm::vec3& Material::ambient() const
@@ -66,6 +78,16 @@ void Material::setShininess(float shininess)
 const float &Material::shininess() const
 {
     return m_shininess;
+}
+
+const float& Material::alpha() const
+{
+    return m_alpha;
+}
+
+void Material::setAlpha(float alpha)
+{
+    m_alpha = glm::clamp(alpha, 0.0f, 1.0f);
 }
 
 bool Material::sendToGPU(const ShaderProgramPtr& program, const MaterialPtr &material)
@@ -118,6 +140,12 @@ bool Material::sendToGPU(const ShaderProgramPtr& program, const MaterialPtr &mat
     else
     {
         success = false;
+    }
+
+    location = program->getUniformLocation("material.alpha");
+    if(location!=ShaderProgram::null_location)
+    {
+        glcheck(glUniform1f(location, material->alpha()));
     }
 
     return success;

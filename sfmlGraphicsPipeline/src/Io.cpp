@@ -121,7 +121,8 @@ bool read_obj_with_materials(
         glm::vec3 diffuse(tobj_mat.diffuse[0], tobj_mat.diffuse[1], tobj_mat.diffuse[2]);
         glm::vec3 specular(tobj_mat.specular[0], tobj_mat.specular[1], tobj_mat.specular[2]);
         float shininess = tobj_mat.shininess;
-        MaterialPtr mat = std::make_shared<Material>(ambient, diffuse, specular, shininess);
+        float alpha = glm::clamp(tobj_mat.dissolve, 0.0f, 1.0f);
+        MaterialPtr mat = std::make_shared<Material>(ambient, diffuse, specular, shininess, alpha);
         materials.push_back(mat);
     }
 
@@ -258,7 +259,8 @@ bool read_obj_with_materials_indexed(
         glm::vec3 diffuse(tobj_mat.diffuse[0], tobj_mat.diffuse[1], tobj_mat.diffuse[2]);
         glm::vec3 specular(tobj_mat.specular[0], tobj_mat.specular[1], tobj_mat.specular[2]);
         float shininess = tobj_mat.shininess;
-        MaterialPtr mat = std::make_shared<Material>(ambient, diffuse, specular, shininess);
+        float alpha = glm::clamp(tobj_mat.dissolve, 0.0f, 1.0f);
+        MaterialPtr mat = std::make_shared<Material>(ambient, diffuse, specular, shininess, alpha);
         materials.push_back(mat);
     }
 

@@ -49,6 +49,14 @@ public:
     Material(const glm::vec3& ambient, const glm::vec3& diffuse, const glm::vec3& specular, const float& shininess);
 
     /**
+     * @brief Construct a material with transparency.
+     *
+     * @param alpha Opacity in the range [0,1]. 0 is transparent and 1 is opaque.
+     */
+    Material(const glm::vec3& ambient, const glm::vec3& diffuse, const glm::vec3& specular,
+             const float& shininess, const float& alpha);
+
+    /**
      * @brief Access to the ambient vector of the material.
      *
      * @return A const reference to m_ambient.
@@ -108,6 +116,12 @@ public:
      */
     void setShininess(float shininess);
 
+    /** @brief Access the opacity in the range [0,1]. */
+    const float& alpha() const;
+
+    /** @brief Set the opacity in the range [0,1]. */
+    void setAlpha(float alpha);
+
     /**
      * @brief Get location for the attributes of the material and send the data to the GPU as uniforms.
      *
@@ -140,6 +154,7 @@ private:
     glm::vec3 m_diffuse; /*!< The diffuse material vector defines the color of the object under diffuse lighting. */
     glm::vec3 m_specular; /*!< The specular material vector sets the color impact a specular light has on the object. */
     float m_shininess; /*!< The shininess impacts the scattering/radius of the specular highlight. */
+    float m_alpha; /*!< The opacity: 0 is transparent and 1 is opaque. */
 };
 
 typedef std::shared_ptr<Material> MaterialPtr; /*!< Smart pointer to a material */
