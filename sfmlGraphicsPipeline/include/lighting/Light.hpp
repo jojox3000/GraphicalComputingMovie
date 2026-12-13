@@ -387,7 +387,8 @@ class SpotLight : public PointLight
         PointLight(position, ambient, diffuse, specular, constant, linear, quadratic),
         m_spotDirection(spotDirection), m_innerCutOff(innerCutOff), m_outerCutOff(outerCutOff)
     {
-        setGlobalTransform(lookAtModel(m_position, m_spotDirection, Light::base_forward));
+        setGlobalTransform(lookAtModel(m_position, m_position + m_spotDirection,
+                                       Light::base_forward));
         updateModelMatrix();
     }
 
