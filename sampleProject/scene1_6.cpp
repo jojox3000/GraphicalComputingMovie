@@ -172,7 +172,6 @@ void create_lights(Viewer& viewer, const std::vector<MeshData>& scene,
             auto renderable = std::make_shared<DirectionalLightRenderable>(flatShader, light);
             renderable->setLocalTransform(getScaleMatrix(0.5));
             viewer.addDirectionalLight(light);
-            viewer.addRenderable(renderable);
             add_light_keyframes(light, m, axisCorrection);
         }
         else if (m.light_type == "SPOT"){
@@ -347,7 +346,7 @@ int main()
     glm::vec4 background_color(0.7,0.7,0.7,1);
     Viewer viewer(1280,720, background_color);
 
-    std::vector<MeshData> scene = open_Json("../../blender_files/scene1_5.json");
+    std::vector<MeshData> scene = open_Json("../../blender_files/scene1_6.json");
     initialize_scene(viewer,scene);
 
     while( viewer.isRunning() )

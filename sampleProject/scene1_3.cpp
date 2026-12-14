@@ -172,7 +172,6 @@ void create_lights(Viewer& viewer, const std::vector<MeshData>& scene,
             auto renderable = std::make_shared<DirectionalLightRenderable>(flatShader, light);
             renderable->setLocalTransform(getScaleMatrix(0.5));
             viewer.addDirectionalLight(light);
-            viewer.addRenderable(renderable);
             add_light_keyframes(light, m, axisCorrection);
         }
         else if (m.light_type == "SPOT"){
@@ -182,10 +181,7 @@ void create_lights(Viewer& viewer, const std::vector<MeshData>& scene,
             float inner = std::cos(half * (1.0f - m.spot_blend));
             auto light = std::make_shared<SpotLight>(position, direction, ambient, diffuse, diffuse,
                                                      1.0f, 0.0f, 0.0f, inner, outer);
-            auto renderable = std::make_shared<SpotLightRenderable>(flatShader, light);
-            renderable->setLocalTransform(glm::scale(glm::mat4(1.0), glm::vec3(0.5f)));
             viewer.addSpotLight(light);
-            viewer.addRenderable(renderable);
             add_light_keyframes(light, m, axisCorrection);
         }
         else if (m.light_type == "POINT"){

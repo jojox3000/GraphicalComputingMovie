@@ -172,7 +172,6 @@ void create_lights(Viewer& viewer, const std::vector<MeshData>& scene,
             auto renderable = std::make_shared<DirectionalLightRenderable>(flatShader, light);
             renderable->setLocalTransform(getScaleMatrix(0.5));
             viewer.addDirectionalLight(light);
-            viewer.addRenderable(renderable);
             add_light_keyframes(light, m, axisCorrection);
         }
         else if (m.light_type == "SPOT"){
