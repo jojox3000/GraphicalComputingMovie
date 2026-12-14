@@ -1,3 +1,0 @@
-/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sfmlGraphicsPipeline/build/CMakeFiles/SFML_GRAPHICS_PIPELINE.dir
-/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sfmlGraphicsPipeline/build/CMakeFiles/edit_cache.dir
-/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sfmlGraphicsPipeline/build/CMakeFiles/rebuild_cache.dir
