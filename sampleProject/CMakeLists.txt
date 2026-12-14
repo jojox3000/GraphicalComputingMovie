@@ -81,11 +81,7 @@ endif()
 #TINYOBJLOADER Libraries	
 set(TINYOBJLOADER_INCLUDE_DIRS "${CMAKE_CURRENT_SOURCE_DIR}/../sfmlGraphicsPipeline/extlib/tinyobjloader/" CACHE PATH "tinyobjloader")
 include_directories(${TINYOBJLOADER_INCLUDE_DIRS})	
-if(UNIX OR WIN32)
-    set(TINYOBJLOADER_LIBRARIES "${CMAKE_CURRENT_SOURCE_DIR}/../sfmlGraphicsPipeline/extlib/tinyobjloader/build/libtinyobjloader.a" CACHE FILEPATH "tinyobjloader")
-elseif(APPLE)
-    message("APPLE platform not handled")
-endif()
+add_subdirectory("${CMAKE_CURRENT_SOURCE_DIR}/../sfmlGraphicsPipeline/extlib/tinyobjloader" "${CMAKE_CURRENT_BINARY_DIR}/tinyobjloader")
 
 include_directories(${CMAKE_CURRENT_SOURCE_DIR}/extlib  )
 
@@ -108,7 +104,7 @@ foreach( SOURCE_PATH IN LISTS SOURCE_PATHS)
     target_link_libraries(${EXECUTABLE_NAME} ${SFML_GRAPHICS_LIBRARIES})
     target_link_libraries(${EXECUTABLE_NAME} ${GLEW_LIBRARIES})
     target_link_libraries(${EXECUTABLE_NAME} ${FREETYPE_LIBRARIES})
-    target_link_libraries(${EXECUTABLE_NAME} ${TINYOBJLOADER_LIBRARIES})
+    target_link_libraries(${EXECUTABLE_NAME} tinyobjloader)
     if (OPENGL_FOUND)
         target_link_libraries(${EXECUTABLE_NAME} ${OPENGL_LIBRARIES})
         target_link_libraries(${EXECUTABLE_NAME} m)  # if you use maths.h
