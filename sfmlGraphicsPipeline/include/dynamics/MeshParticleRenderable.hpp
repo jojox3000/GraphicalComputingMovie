@@ -49,7 +49,7 @@ public:
     const ParticlePtr& getParticle() const;
 
 protected:
-    /** Met à jour la transformation locale depuis la particule. */
+    /** Met à jour la transformation globale depuis la particule. */
     void do_animate(float time) override;
 
 private:

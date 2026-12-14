@@ -58,7 +58,7 @@ uniform Material material;
 uniform int numberOfDirectionalLight = 0;
 uniform DirectionalLight directionalLight[MAX_NR_DIRECTIONAL_LIGHTS];
 
-#define MAX_NR_POINT_LIGHTS 10
+#define MAX_NR_POINT_LIGHTS 16
 uniform int numberOfPointLight = 0;
 uniform PointLight pointLight[MAX_NR_POINT_LIGHTS];
 

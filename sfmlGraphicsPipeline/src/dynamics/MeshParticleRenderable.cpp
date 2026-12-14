@@ -54,6 +54,6 @@ void MeshParticleRenderable::do_animate(float time){
     glm::mat4 T = glm::translate(glm::mat4(1.0f), m_particle->getPosition());
     glm::mat4 R = glm::mat4_cast(m_orientation);
     glm::mat4 S = glm::scale(glm::mat4(1.0f), m_scale);
-    setLocalTransform(T * R * S);
+    setGlobalTransform(T * R * S);
 }
 

@@ -62,6 +62,17 @@ struct MeshData{
     float fov_y = 0.0f, clip_start = 0.1f, clip_end = 100.0f;
 } ;
 
+class EmptyRenderable : public KeyframedHierarchicalRenderable
+{
+public:
+    explicit EmptyRenderable(const ShaderProgramPtr& shader)
+        : KeyframedHierarchicalRenderable(shader)
+    {}
+
+private:
+    void do_draw() override {}
+};
+
 glm::vec3 readVec3(const json& j) {
     return {j.at(0).get<float>(),
             j.at(1).get<float>(),
@@ -146,7 +157,7 @@ void create_lights(Viewer& viewer, const std::vector<MeshData>& scene,
 {
     // Puissance des lumières
     const float kSun   = 0.8f;
-    const float kSpot  = 1.7e-4f;  
+    const float kSpot  = 1.7e-2f;  
     const float kPoint = 1.0e-1f;  
 
     for (const MeshData& m : scene){
@@ -167,7 +178,6 @@ void create_lights(Viewer& viewer, const std::vector<MeshData>& scene,
             auto renderable = std::make_shared<DirectionalLightRenderable>(flatShader, light);
             renderable->setLocalTransform(getScaleMatrix(0.5));
             viewer.addDirectionalLight(light);
-            viewer.addRenderable(renderable);
             add_light_keyframes(light, m, axisCorrection);
         }
         else if (m.light_type == "SPOT"){
@@ -180,7 +190,6 @@ void create_lights(Viewer& viewer, const std::vector<MeshData>& scene,
             auto renderable = std::make_shared<SpotLightRenderable>(flatShader, light);
             renderable->setLocalTransform(glm::scale(glm::mat4(1.0), glm::vec3(0.5f)));
             viewer.addSpotLight(light);
-            viewer.addRenderable(renderable);
             add_light_keyframes(light, m, axisCorrection);
         }
         else if (m.light_type == "POINT"){
@@ -249,7 +258,7 @@ void initialize_scene( Viewer& viewer, std::vector<MeshData>& scene )
                 glm::quat startRot = axisCorrection * mesh.rotation;
 
                 ParticlePtr clopePart = std::make_shared<Particle>(
-                    startPos, glm::vec3(0.0f, 7.0f, 4.0f), /*masse*/ 0.05f, /*rayon*/ 0.05f);
+                    startPos, glm::vec3(0.0f, 5.0f, 3.0f), /*masse*/ 0.05f, /*rayon*/ 0.05f);
                 system->addParticle(clopePart);
 
                 auto clope = std::make_shared<MeshParticleRenderable>(
@@ -293,6 +302,21 @@ void initialize_scene( Viewer& viewer, std::vector<MeshData>& scene )
             MeshMap[mesh.name] = cube;
         
         }
+
+        if (mesh.type == "EMPTY"){
+            auto empty = std::make_shared<EmptyRenderable>(phong_shader);
+            const glm::mat4 importedTransform =
+                GeometricTransformation(mesh.translation, mesh.rotation, mesh.scale).toMatrix();
+
+            if (mesh.parent_name == ""){
+                empty->setGlobalTransform(correctionMatrix * importedTransform);
+            }
+            else{
+                empty->setGlobalTransform(importedTransform);
+            }
+            MeshMap[mesh.name] = empty;
+        }
+
         if (mesh.type == "CAMERA")
         {
             const glm::mat4 cameraWorldTransform =
@@ -303,7 +327,7 @@ void initialize_scene( Viewer& viewer, std::vector<MeshData>& scene )
             viewer.getCamera().setZnear(mesh.clip_start);
             viewer.getCamera().setZfar(mesh.clip_end);
         }
-        if (mesh.type=="MESH" && !mesh.keyframes.empty()){
+        if ((mesh.type=="MESH"|| mesh.type=="EMPTY") && !mesh.keyframes.empty()){
             for (const KeyframeData& keyframe : mesh.keyframes){
                 if (mesh.parent_name == ""){
                     MeshMap.at(mesh.name)->addGlobalTransformKeyframe(
@@ -319,7 +343,7 @@ void initialize_scene( Viewer& viewer, std::vector<MeshData>& scene )
 
     }
     for (const MeshData& mesh : scene){
-        if (mesh.type != "MESH" || mesh.name == "background" || mesh.name == "clope") continue;
+        if ((mesh.type != "MESH" && mesh.type != "EMPTY") || mesh.name == "background" || mesh.name == "clope") continue;
         if (mesh.parent_name != ""){
             HierarchicalRenderable::addChild( MeshMap.at(mesh.parent_name), MeshMap.at(mesh.name));
         }
@@ -335,7 +359,7 @@ void initialize_scene( Viewer& viewer, std::vector<MeshData>& scene )
     // Sol : remplace floorY par la hauteur du sol de ta scène, en Y-up
     float floorY = 0.0f;
     system->addPlaneObstacle(std::make_shared<Plane>(glm::vec3(0,1,0), glm::vec3(0,floorY,0)));
-    system->setCollisionsDetection(true);
+    system->setCollisionsDetection(false);
     system->setRestitution(0.2f);
 
     const std::string backgroundImagePath = "../../background_images/image(7).png";
