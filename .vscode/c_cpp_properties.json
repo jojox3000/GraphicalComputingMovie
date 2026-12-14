@@ -4,7 +4,8 @@
             "name": "Linux",
             "includePath": [
                 "${workspaceFolder}/**",
-                "${workspaceFolder}/sampleProject/extlib"
+                "${workspaceFolder}/sampleProject/extlib",
+                "${workspaceFolder}/sfmlGraphicsPipeline/include/dynamics"
             ],
             "defines": [],
             "compilerPath": "/usr/bin/gcc",

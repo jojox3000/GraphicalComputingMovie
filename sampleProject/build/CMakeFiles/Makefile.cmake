@@ -61,5 +61,8 @@ set(CMAKE_DEPEND_INFO_FILES
   "CMakeFiles/scene1.dir/DependInfo.cmake"
   "CMakeFiles/scene1_1.dir/DependInfo.cmake"
   "CMakeFiles/scene1_2.dir/DependInfo.cmake"
+  "CMakeFiles/scene1_3.dir/DependInfo.cmake"
+  "CMakeFiles/scene1_4.dir/DependInfo.cmake"
+  "CMakeFiles/scene1_5.dir/DependInfo.cmake"
   "CMakeFiles/scene_test.dir/DependInfo.cmake"
   )

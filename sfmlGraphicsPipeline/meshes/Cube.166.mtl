@@ -1,0 +1,13 @@
+# Blender 5.3.1 MTL File: 'scene1.5.blend'
+# www.blender.org
+
+newmtl White_Yellow_Wall.001
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd White Yellow Wall_BaseColor.jpg
+map_Ns White Yellow Wall_Roughness.jpg
+map_Bump -bm 1.000000 White Yellow Wall_Normal.jpg

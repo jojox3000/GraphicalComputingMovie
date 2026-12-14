@@ -55,6 +55,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/SFML_GRAPHICS_PIPELINE.dir/src/dynamics/EulerExplicitSolver.cpp.o.d"
   "CMakeFiles/SFML_GRAPHICS_PIPELINE.dir/src/dynamics/ForceField.cpp.o"
   "CMakeFiles/SFML_GRAPHICS_PIPELINE.dir/src/dynamics/ForceField.cpp.o.d"
+  "CMakeFiles/SFML_GRAPHICS_PIPELINE.dir/src/dynamics/MeshParticleRenderable.cpp.o"
+  "CMakeFiles/SFML_GRAPHICS_PIPELINE.dir/src/dynamics/MeshParticleRenderable.cpp.o.d"
   "CMakeFiles/SFML_GRAPHICS_PIPELINE.dir/src/dynamics/Particle.cpp.o"
   "CMakeFiles/SFML_GRAPHICS_PIPELINE.dir/src/dynamics/Particle.cpp.o.d"
   "CMakeFiles/SFML_GRAPHICS_PIPELINE.dir/src/dynamics/ParticleListRenderable.cpp.o"

@@ -299,6 +299,45 @@ scene1_2/fast:
 .PHONY : scene1_2/fast
 
 #=============================================================================
+# Target rules for targets named scene1_3
+
+# Build rule for target.
+scene1_3: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 scene1_3
+.PHONY : scene1_3
+
+# fast build rule for target.
+scene1_3/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1_3.dir/build.make CMakeFiles/scene1_3.dir/build
+.PHONY : scene1_3/fast
+
+#=============================================================================
+# Target rules for targets named scene1_4
+
+# Build rule for target.
+scene1_4: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 scene1_4
+.PHONY : scene1_4
+
+# fast build rule for target.
+scene1_4/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1_4.dir/build.make CMakeFiles/scene1_4.dir/build
+.PHONY : scene1_4/fast
+
+#=============================================================================
+# Target rules for targets named scene1_5
+
+# Build rule for target.
+scene1_5: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 scene1_5
+.PHONY : scene1_5
+
+# fast build rule for target.
+scene1_5/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1_5.dir/build.make CMakeFiles/scene1_5.dir/build
+.PHONY : scene1_5/fast
+
+#=============================================================================
 # Target rules for targets named scene_test
 
 # Build rule for target.
@@ -647,6 +686,78 @@ scene1_2.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1_2.dir/build.make CMakeFiles/scene1_2.dir/scene1_2.cpp.s
 .PHONY : scene1_2.cpp.s
 
+scene1_3.o: scene1_3.cpp.o
+.PHONY : scene1_3.o
+
+# target to build an object file
+scene1_3.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1_3.dir/build.make CMakeFiles/scene1_3.dir/scene1_3.cpp.o
+.PHONY : scene1_3.cpp.o
+
+scene1_3.i: scene1_3.cpp.i
+.PHONY : scene1_3.i
+
+# target to preprocess a source file
+scene1_3.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1_3.dir/build.make CMakeFiles/scene1_3.dir/scene1_3.cpp.i
+.PHONY : scene1_3.cpp.i
+
+scene1_3.s: scene1_3.cpp.s
+.PHONY : scene1_3.s
+
+# target to generate assembly for a file
+scene1_3.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1_3.dir/build.make CMakeFiles/scene1_3.dir/scene1_3.cpp.s
+.PHONY : scene1_3.cpp.s
+
+scene1_4.o: scene1_4.cpp.o
+.PHONY : scene1_4.o
+
+# target to build an object file
+scene1_4.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1_4.dir/build.make CMakeFiles/scene1_4.dir/scene1_4.cpp.o
+.PHONY : scene1_4.cpp.o
+
+scene1_4.i: scene1_4.cpp.i
+.PHONY : scene1_4.i
+
+# target to preprocess a source file
+scene1_4.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1_4.dir/build.make CMakeFiles/scene1_4.dir/scene1_4.cpp.i
+.PHONY : scene1_4.cpp.i
+
+scene1_4.s: scene1_4.cpp.s
+.PHONY : scene1_4.s
+
+# target to generate assembly for a file
+scene1_4.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1_4.dir/build.make CMakeFiles/scene1_4.dir/scene1_4.cpp.s
+.PHONY : scene1_4.cpp.s
+
+scene1_5.o: scene1_5.cpp.o
+.PHONY : scene1_5.o
+
+# target to build an object file
+scene1_5.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1_5.dir/build.make CMakeFiles/scene1_5.dir/scene1_5.cpp.o
+.PHONY : scene1_5.cpp.o
+
+scene1_5.i: scene1_5.cpp.i
+.PHONY : scene1_5.i
+
+# target to preprocess a source file
+scene1_5.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1_5.dir/build.make CMakeFiles/scene1_5.dir/scene1_5.cpp.i
+.PHONY : scene1_5.cpp.i
+
+scene1_5.s: scene1_5.cpp.s
+.PHONY : scene1_5.s
+
+# target to generate assembly for a file
+scene1_5.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1_5.dir/build.make CMakeFiles/scene1_5.dir/scene1_5.cpp.s
+.PHONY : scene1_5.cpp.s
+
 scene_test.o: scene_test.cpp.o
 .PHONY : scene_test.o
 
@@ -693,6 +804,9 @@ help:
 	@echo "... scene1"
 	@echo "... scene1_1"
 	@echo "... scene1_2"
+	@echo "... scene1_3"
+	@echo "... scene1_4"
+	@echo "... scene1_5"
 	@echo "... scene_test"
 	@echo "... demo_cubemap_blurring.o"
 	@echo "... demo_cubemap_blurring.i"
@@ -736,6 +850,15 @@ help:
 	@echo "... scene1_2.o"
 	@echo "... scene1_2.i"
 	@echo "... scene1_2.s"
+	@echo "... scene1_3.o"
+	@echo "... scene1_3.i"
+	@echo "... scene1_3.s"
+	@echo "... scene1_4.o"
+	@echo "... scene1_4.i"
+	@echo "... scene1_4.s"
+	@echo "... scene1_5.o"
+	@echo "... scene1_5.i"
+	@echo "... scene1_5.s"
 	@echo "... scene_test.o"
 	@echo "... scene_test.i"
 	@echo "... scene_test.s"

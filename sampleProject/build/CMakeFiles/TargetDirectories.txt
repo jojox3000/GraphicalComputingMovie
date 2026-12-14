@@ -12,6 +12,9 @@
 /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles/scene1.dir
 /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles/scene1_1.dir
 /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles/scene1_2.dir
+/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles/scene1_3.dir
+/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles/scene1_4.dir
+/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles/scene1_5.dir
 /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles/scene_test.dir
 /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles/edit_cache.dir
 /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles/rebuild_cache.dir

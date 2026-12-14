@@ -1,7 +1,7 @@
-# Blender 5.3.0 MTL File: 'scene1.1.blend'
+# Blender 5.3.1 MTL File: 'scene1.5.blend'
 # www.blender.org
 
-newmtl Ground
+newmtl Ground.001
 Ns 390.625000
 Ka 1.000000 1.000000 1.000000
 Kd 0.011357 0.006043 0.024747

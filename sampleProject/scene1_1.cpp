@@ -22,6 +22,12 @@
 #include <lighting/PointLightRenderable.hpp>
 #include <lighting/SpotLightRenderable.hpp>
 #include <FrameRenderable.hpp>
+#include <dynamics/Particle.hpp>
+#include <dynamics/ConstantForceField.hpp>
+#include <dynamics/ParticleRenderable.hpp>
+#include <dynamics/DynamicSystemRenderable.hpp>
+#include <dynamics/EulerExplicitSolver.hpp>
+#include <dynamics/MeshParticleRenderable.hpp>
 
 
 // for convenience
@@ -222,10 +228,43 @@ void initialize_scene( Viewer& viewer, std::vector<MeshData>& scene )
     std::vector<std::vector<glm::vec2>> all_texcoords;
     std::vector<std::vector<unsigned int>> all_indices;
     std::vector<MaterialPtr> materials;
+    std::vector<glm::vec4> colors;
+
+    //pour le physics based
+    DynamicSystemPtr system = std::make_shared<DynamicSystem>();
+    system->setSolver(std::make_shared<EulerExplicitSolver>());
+    system->setDt(0.01);
+    DynamicSystemRenderablePtr systemRenderable = std::make_shared<DynamicSystemRenderable>(system);
+    viewer.addRenderable(systemRenderable);
 
     for (const MeshData& mesh : scene){
         if (mesh.type=="MESH"){
             if (mesh.name == "background") continue;
+
+            if (mesh.name == "clope") {
+                read_obj_with_materials(mesh.path, mtl_basepath, all_positions, all_normals, all_texcoords, materials);
+
+                // Conversion Blender (Z-up) -> OpenGL (Y-up), comme pour le reste
+                glm::vec3 startPos = axisCorrection * mesh.translation;
+                glm::quat startRot = axisCorrection * mesh.rotation;
+
+                ParticlePtr clopePart = std::make_shared<Particle>(
+                    startPos, glm::vec3(0.0f, 7.0f, 4.0f), /*masse*/ 0.05f, /*rayon*/ 0.05f);
+                system->addParticle(clopePart);
+
+                auto clope = std::make_shared<MeshParticleRenderable>(
+                    phong_shader, all_positions[0], all_normals[0], colors, materials[0],
+                    clopePart, startRot, /*omega*/ glm::vec3(3.0f, 5.0f, 1.0f), /*damping*/ 1.0f,
+                    mesh.scale);
+                for (int i = 1; i < (int)materials.size(); ++i) {
+                    auto part = std::make_shared<LightedMeshRenderable>(
+                        phong_shader, all_positions[i], all_normals[i], colors, materials[i]);
+                    HierarchicalRenderable::addChild(clope, part);
+                }
+                HierarchicalRenderable::addChild(systemRenderable, clope);
+                MeshMap[mesh.name] = clope;
+                continue;   // pas de MeshMap, pas de keyframes pour la clope
+            }
 
             // Create mesh
             read_obj_with_materials(mesh.path, mtl_basepath, all_positions, all_normals, all_texcoords, materials);
@@ -280,7 +319,7 @@ void initialize_scene( Viewer& viewer, std::vector<MeshData>& scene )
 
     }
     for (const MeshData& mesh : scene){
-        if (mesh.type != "MESH" || mesh.name == "background") continue;
+        if (mesh.type != "MESH" || mesh.name == "background" || mesh.name == "clope") continue;
         if (mesh.parent_name != ""){
             HierarchicalRenderable::addChild( MeshMap.at(mesh.parent_name), MeshMap.at(mesh.name));
         }
@@ -288,6 +327,16 @@ void initialize_scene( Viewer& viewer, std::vector<MeshData>& scene )
             viewer.addRenderable(MeshMap.at(mesh.name));
         }
     }
+
+
+    ConstantForceFieldPtr gravity = std::make_shared<ConstantForceField>(system->getParticles(), DynamicSystem::gravity);
+    system->addForceField(gravity);
+
+    // Sol : remplace floorY par la hauteur du sol de ta scène, en Y-up
+    float floorY = 0.0f;
+    system->addPlaneObstacle(std::make_shared<Plane>(glm::vec3(0,1,0), glm::vec3(0,floorY,0)));
+    system->setCollisionsDetection(true);
+    system->setRestitution(0.2f);
 
     const std::string backgroundImagePath = "../../background_images/image(7).png";
     sf::Image backgroundImage;

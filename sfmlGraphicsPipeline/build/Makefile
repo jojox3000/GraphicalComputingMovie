@@ -801,6 +801,30 @@ src/dynamics/ForceField.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SFML_GRAPHICS_PIPELINE.dir/build.make CMakeFiles/SFML_GRAPHICS_PIPELINE.dir/src/dynamics/ForceField.cpp.s
 .PHONY : src/dynamics/ForceField.cpp.s
 
+src/dynamics/MeshParticleRenderable.o: src/dynamics/MeshParticleRenderable.cpp.o
+.PHONY : src/dynamics/MeshParticleRenderable.o
+
+# target to build an object file
+src/dynamics/MeshParticleRenderable.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SFML_GRAPHICS_PIPELINE.dir/build.make CMakeFiles/SFML_GRAPHICS_PIPELINE.dir/src/dynamics/MeshParticleRenderable.cpp.o
+.PHONY : src/dynamics/MeshParticleRenderable.cpp.o
+
+src/dynamics/MeshParticleRenderable.i: src/dynamics/MeshParticleRenderable.cpp.i
+.PHONY : src/dynamics/MeshParticleRenderable.i
+
+# target to preprocess a source file
+src/dynamics/MeshParticleRenderable.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SFML_GRAPHICS_PIPELINE.dir/build.make CMakeFiles/SFML_GRAPHICS_PIPELINE.dir/src/dynamics/MeshParticleRenderable.cpp.i
+.PHONY : src/dynamics/MeshParticleRenderable.cpp.i
+
+src/dynamics/MeshParticleRenderable.s: src/dynamics/MeshParticleRenderable.cpp.s
+.PHONY : src/dynamics/MeshParticleRenderable.s
+
+# target to generate assembly for a file
+src/dynamics/MeshParticleRenderable.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SFML_GRAPHICS_PIPELINE.dir/build.make CMakeFiles/SFML_GRAPHICS_PIPELINE.dir/src/dynamics/MeshParticleRenderable.cpp.s
+.PHONY : src/dynamics/MeshParticleRenderable.cpp.s
+
 src/dynamics/Particle.o: src/dynamics/Particle.cpp.o
 .PHONY : src/dynamics/Particle.o
 
@@ -1614,6 +1638,9 @@ help:
 	@echo "... src/dynamics/ForceField.o"
 	@echo "... src/dynamics/ForceField.i"
 	@echo "... src/dynamics/ForceField.s"
+	@echo "... src/dynamics/MeshParticleRenderable.o"
+	@echo "... src/dynamics/MeshParticleRenderable.i"
+	@echo "... src/dynamics/MeshParticleRenderable.s"
 	@echo "... src/dynamics/Particle.o"
 	@echo "... src/dynamics/Particle.i"
 	@echo "... src/dynamics/Particle.s"

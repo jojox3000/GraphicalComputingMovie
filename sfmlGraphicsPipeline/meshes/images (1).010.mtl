@@ -1,0 +1,12 @@
+# Blender 5.3.1 MTL File: 'scene1.5.blend'
+# www.blender.org
+
+newmtl images_(1).002
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ni 1.500000
+illum 2
+map_Kd toy-house-kamaraj-road-bangalore-toy-shops-0fce7p50sh.webp
+map_Ke toy-house-kamaraj-road-bangalore-toy-shops-0fce7p50sh.webp
+map_d toy-house-kamaraj-road-bangalore-toy-shops-0fce7p50sh.webp
