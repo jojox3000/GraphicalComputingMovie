@@ -1,12 +1,12 @@
-# Blender 5.3.1 MTL File: 'scene1.1.blend'
+# Blender 5.3.1 MTL File: 'scene1.5.blend'
 # www.blender.org
 
-newmtl Material.021
-Ns 250.000000
+newmtl Material.022
+Ns 93.302483
 Ka 1.000000 1.000000 1.000000
-Kd 0.800000 0.800000 0.800000
 Ks 0.500000 0.500000 0.500000
 Ke 0.000000 0.000000 0.000000
 Ni 1.500000
 d 1.000000
 illum 2
+map_Kd -s 3.6999998 3.6999998 3.6999998 TexturesCom_ConcretePlates0211_1_seamless_S.png

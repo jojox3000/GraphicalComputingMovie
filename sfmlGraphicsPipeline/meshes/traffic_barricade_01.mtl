@@ -1,7 +1,7 @@
-# Blender 5.3.1 MTL File: 'scene1.2.blend'
+# Blender 5.3.1 MTL File: 'scene1.5.blend'
 # www.blender.org
 
-newmtl traffic_barricade
+newmtl traffic_barricade.001
 Ns 10.000005
 Ka 1.000000 1.000000 1.000000
 Kd 0.588000 0.588000 0.588000

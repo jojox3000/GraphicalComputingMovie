@@ -464,7 +464,7 @@ vt 0.676800 0.897500
 vt 0.689900 0.897500
 vt 0.676800 0.979000
 s 1
-usemtl traffic_barricade
+usemtl traffic_barricade.001
 f 1/1/1 2/2/1 3/3/1
 f 4/4/2 5/5/2 6/6/2
 f 7/7/2 5/5/2 4/4/2
