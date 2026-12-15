@@ -14,6 +14,7 @@
 #include <vector>
 #include <map>
 #include <texturing/TexturedPlaneRenderable.hpp>
+#include <dynamics/ParticleListRenderable.hpp>
 
 #include <lighting/LightedMeshRenderable.hpp>
 #include <lighting/LightedCubeRenderable.hpp>
@@ -28,6 +29,7 @@
 #include <dynamics/DynamicSystemRenderable.hpp>
 #include <dynamics/EulerExplicitSolver.hpp>
 #include <dynamics/MeshParticleRenderable.hpp>
+#include <random>
 
 
 // for convenience
@@ -71,6 +73,62 @@ public:
 
 private:
     void do_draw() override {}
+};
+
+
+class RainRenderable : public HierarchicalRenderable
+{
+public:
+    RainRenderable(const std::vector<ParticlePtr>& particles,
+                       const std::vector<glm::vec2>& drift,
+                       const glm::vec3& center,
+                       float horizontalRadius,
+                       float bottom,
+                       float top)
+        : HierarchicalRenderable(nullptr),
+          m_particles(particles),
+          m_drift(drift),
+          m_center(center),
+          m_bottom(bottom),
+          m_top(top),
+          m_lastTime(0.0f),
+          m_randomEngine(std::random_device{}()),
+          m_horizontalOffset(-horizontalRadius, horizontalRadius)
+    {}
+
+private:
+    void do_draw() override {}
+
+    void do_animate(float time) override
+    {
+        const float dt = std::max(0.0f, std::min(time - m_lastTime, 0.1f));
+        m_lastTime = time;
+
+        for (std::size_t i = 0; i < m_particles.size(); ++i){
+            ParticlePtr& particle = m_particles[i];
+            glm::vec3 position = particle->getPosition();
+            position.y -= 8.0f * dt;
+            position.x += m_drift[i].x * dt;
+            position.z += m_drift[i].y * dt;
+
+            if (position.y < m_bottom){
+                position.x = m_center.x + m_horizontalOffset(m_randomEngine);
+                position.y = m_top;
+                position.z = m_center.z + m_horizontalOffset(m_randomEngine);
+            }
+
+            particle->setPosition(position);
+        }
+    }
+
+    std::vector<ParticlePtr> m_particles;
+    std::vector<glm::vec2> m_drift;
+    glm::vec3 m_center;
+    float m_bottom;
+    float m_top;
+    float m_lastTime;
+    std::mt19937 m_randomEngine;
+    std::uniform_real_distribution<float> m_horizontalOffset;
 };
 
 glm::vec3 readVec3(const json& j) {
@@ -204,6 +262,46 @@ void create_lights(Viewer& viewer, const std::vector<MeshData>& scene,
     
 }
 
+void add_rainfall(Viewer& viewer)
+{
+    const glm::vec3 center = viewer.getCamera().getPosition();
+    const float horizontalRadius = 30.0f;
+    const float bottom = center.y - 5.0f;
+    const float top = center.y + 25.0f;
+    const std::size_t particleCount = 10000;
+
+    std::mt19937 randomEngine(std::random_device{}());
+    std::uniform_real_distribution<float> xzOffset(-horizontalRadius, horizontalRadius);
+    std::uniform_real_distribution<float> yOffset(bottom, top);
+    std::uniform_real_distribution<float> radius(0.005f, 0.03f);
+    std::uniform_real_distribution<float> drift(-0.2f, 0.2f);
+
+    std::vector<ParticlePtr> particles;
+    std::vector<glm::vec2> driftSpeeds;
+    particles.reserve(particleCount);
+    driftSpeeds.reserve(particleCount);
+    for (std::size_t i = 0; i < particleCount; ++i){
+        const glm::vec3 position(
+            center.x + xzOffset(randomEngine),
+            yOffset(randomEngine),
+            center.z + xzOffset(randomEngine));
+        particles.push_back(std::make_shared<Particle>(
+            position, glm::vec3(0.0f), 1.0f, radius(randomEngine)));
+        driftSpeeds.emplace_back(drift(randomEngine), drift(randomEngine));
+    }
+
+    ShaderProgramPtr rainShader = std::make_shared<ShaderProgram>(
+        "../../sfmlGraphicsPipeline/shaders/rainVertex.glsl",
+        "../../sfmlGraphicsPipeline/shaders/rainFragment.glsl");
+    viewer.addShaderProgram(rainShader);
+
+    auto rainfall = std::make_shared<RainRenderable>(
+        particles, driftSpeeds, center, horizontalRadius, bottom, top);
+    auto particleRenderer = std::make_shared<ParticleListRenderable>(
+        rainShader, particles, 6u, 8u);
+    HierarchicalRenderable::addChild(rainfall, particleRenderer);
+    viewer.addRenderable(rainfall);
+}
 
 void initialize_scene( Viewer& viewer, std::vector<MeshData>& scene )
 {
@@ -258,7 +356,7 @@ void initialize_scene( Viewer& viewer, std::vector<MeshData>& scene )
                 glm::quat startRot = axisCorrection * mesh.rotation;
 
                 ParticlePtr clopePart = std::make_shared<Particle>(
-                    startPos, glm::vec3(0.0f, 5.0f, 3.0f), /*masse*/ 0.05f, /*rayon*/ 0.05f);
+                    startPos, glm::vec3(0.0f, 5.0f, 3.0f), /*masse*/ 1.5f, /*rayon*/ 0.05f);
                 system->addParticle(clopePart);
 
                 auto clope = std::make_shared<MeshParticleRenderable>(
@@ -382,6 +480,7 @@ void initialize_scene( Viewer& viewer, std::vector<MeshData>& scene )
     background->priority() = 100;
     viewer.addRenderable(background);
 
+    add_rainfall(viewer);
     create_lights(viewer, scene, flatShader, axisCorrection);
     viewer.startAnimation();
 

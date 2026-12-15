@@ -60,10 +60,10 @@ struct MeshData{
     float fov_y = 0.0f, clip_start = 0.1f, clip_end = 100.0f;
 } ;
 
-class SnowfallRenderable : public HierarchicalRenderable
+class RainRenderable : public HierarchicalRenderable
 {
 public:
-    SnowfallRenderable(const std::vector<ParticlePtr>& particles,
+    RainRenderable(const std::vector<ParticlePtr>& particles,
                        const std::vector<glm::vec2>& drift,
                        const glm::vec3& center,
                        float horizontalRadius,
@@ -281,7 +281,7 @@ void add_snowfall(Viewer& viewer)
         "../../sfmlGraphicsPipeline/shaders/snowFragment.glsl");
     viewer.addShaderProgram(snowShader);
 
-    auto snowfall = std::make_shared<SnowfallRenderable>(
+    auto snowfall = std::make_shared<RainRenderable>(
         particles, driftSpeeds, center, horizontalRadius, bottom, top);
     auto particleRenderer = std::make_shared<ParticleListRenderable>(
         snowShader, particles, 6u, 8u);
