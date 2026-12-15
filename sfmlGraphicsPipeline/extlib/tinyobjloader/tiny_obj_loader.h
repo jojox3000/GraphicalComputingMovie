@@ -998,16 +998,17 @@ bool LoadObj(std::vector<shape_t> &shapes,       // [output]
 
     // load mtl
     if ((0 == strncmp(token, "mtllib", 6)) && isSpace((token[6]))) {
-      char namebuf[TINYOBJ_SSCANF_BUFFER_SIZE];
       token += 7;
-#ifdef _MSC_VER
-      sscanf_s(token, "%s", namebuf, (unsigned)_countof(namebuf));
-#else
-      sscanf(token, "%s", namebuf);
-#endif
+      std::string material_filename(token);
+      const size_t first = material_filename.find_first_not_of(" \t");
+      if (first == std::string::npos) {
+        continue;
+      }
+      const size_t last = material_filename.find_last_not_of(" \t\r");
+      material_filename = material_filename.substr(first, last - first + 1);
 
       std::string err_mtl;
-      bool ok = readMatFn(namebuf, materials, material_map, err_mtl);
+      bool ok = readMatFn(material_filename, materials, material_map, err_mtl);
       err += err_mtl;
 
       if (!ok) {

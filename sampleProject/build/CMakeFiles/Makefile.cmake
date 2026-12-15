@@ -54,6 +54,7 @@ set(CMAKE_DEPEND_INFO_FILES
   "CMakeFiles/demo_moving_lights.dir/DependInfo.cmake"
   "CMakeFiles/demo_nonrigid.dir/DependInfo.cmake"
   "CMakeFiles/desert.dir/DependInfo.cmake"
+  "CMakeFiles/meduse_building.dir/DependInfo.cmake"
   "CMakeFiles/practical1.dir/DependInfo.cmake"
   "CMakeFiles/practical2.dir/DependInfo.cmake"
   "CMakeFiles/practical3.dir/DependInfo.cmake"

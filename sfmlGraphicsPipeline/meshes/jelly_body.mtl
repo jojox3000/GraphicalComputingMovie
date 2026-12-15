@@ -1,0 +1,12 @@
+# Blender 5.3.1 MTL File: 'meduse_building.blend'
+# www.blender.org
+
+newmtl Material.003
+Ns 103.603577
+Ka 0.241406 0.241406 0.241406
+Kd 0.120378 0.045046 0.800023
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 0.312500
+illum 6

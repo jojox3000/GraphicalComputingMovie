@@ -227,6 +227,19 @@ desert/fast:
 .PHONY : desert/fast
 
 #=============================================================================
+# Target rules for targets named meduse_building
+
+# Build rule for target.
+meduse_building: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 meduse_building
+.PHONY : meduse_building
+
+# fast build rule for target.
+meduse_building/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/meduse_building.dir/build.make CMakeFiles/meduse_building.dir/build
+.PHONY : meduse_building/fast
+
+#=============================================================================
 # Target rules for targets named practical1
 
 # Build rule for target.
@@ -605,6 +618,30 @@ desert.s: desert.cpp.s
 desert.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/desert.dir/build.make CMakeFiles/desert.dir/desert.cpp.s
 .PHONY : desert.cpp.s
+
+meduse_building.o: meduse_building.cpp.o
+.PHONY : meduse_building.o
+
+# target to build an object file
+meduse_building.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/meduse_building.dir/build.make CMakeFiles/meduse_building.dir/meduse_building.cpp.o
+.PHONY : meduse_building.cpp.o
+
+meduse_building.i: meduse_building.cpp.i
+.PHONY : meduse_building.i
+
+# target to preprocess a source file
+meduse_building.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/meduse_building.dir/build.make CMakeFiles/meduse_building.dir/meduse_building.cpp.i
+.PHONY : meduse_building.cpp.i
+
+meduse_building.s: meduse_building.cpp.s
+.PHONY : meduse_building.s
+
+# target to generate assembly for a file
+meduse_building.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/meduse_building.dir/build.make CMakeFiles/meduse_building.dir/meduse_building.cpp.s
+.PHONY : meduse_building.cpp.s
 
 practical1.o: practical1.cpp.o
 .PHONY : practical1.o
@@ -1079,6 +1116,7 @@ help:
 	@echo "... demo_moving_lights"
 	@echo "... demo_nonrigid"
 	@echo "... desert"
+	@echo "... meduse_building"
 	@echo "... practical1"
 	@echo "... practical2"
 	@echo "... practical3"
@@ -1114,6 +1152,9 @@ help:
 	@echo "... desert.o"
 	@echo "... desert.i"
 	@echo "... desert.s"
+	@echo "... meduse_building.o"
+	@echo "... meduse_building.i"
+	@echo "... meduse_building.s"
 	@echo "... practical1.o"
 	@echo "... practical1.i"
 	@echo "... practical1.s"

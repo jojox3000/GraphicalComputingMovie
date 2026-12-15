@@ -3,6 +3,7 @@
 /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles/demo_moving_lights.dir
 /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles/demo_nonrigid.dir
 /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles/desert.dir
+/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles/meduse_building.dir
 /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles/practical1.dir
 /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles/practical2.dir
 /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles/practical3.dir

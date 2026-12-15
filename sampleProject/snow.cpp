@@ -10,10 +10,13 @@
 #include <iostream>
 #include <iomanip>
 #include <stdexcept>
+#include <algorithm>
 #include <nlohmann/json.hpp>
 #include <vector>
 #include <map>
 #include <texturing/TexturedPlaneRenderable.hpp>
+#include <dynamics/Particle.hpp>
+#include <dynamics/ParticleListRenderable.hpp>
 
 #include <lighting/LightedMeshRenderable.hpp>
 #include <lighting/LightedCubeRenderable.hpp>
@@ -22,6 +25,7 @@
 #include <lighting/PointLightRenderable.hpp>
 #include <lighting/SpotLightRenderable.hpp>
 #include <FrameRenderable.hpp>
+#include <random>
 
 
 // for convenience
@@ -55,6 +59,61 @@ struct MeshData{
     // Caméra
     float fov_y = 0.0f, clip_start = 0.1f, clip_end = 100.0f;
 } ;
+
+class SnowfallRenderable : public HierarchicalRenderable
+{
+public:
+    SnowfallRenderable(const std::vector<ParticlePtr>& particles,
+                       const std::vector<glm::vec2>& drift,
+                       const glm::vec3& center,
+                       float horizontalRadius,
+                       float bottom,
+                       float top)
+        : HierarchicalRenderable(nullptr),
+          m_particles(particles),
+          m_drift(drift),
+          m_center(center),
+          m_bottom(bottom),
+          m_top(top),
+          m_lastTime(0.0f),
+          m_randomEngine(std::random_device{}()),
+          m_horizontalOffset(-horizontalRadius, horizontalRadius)
+    {}
+
+private:
+    void do_draw() override {}
+
+    void do_animate(float time) override
+    {
+        const float dt = std::max(0.0f, std::min(time - m_lastTime, 0.1f));
+        m_lastTime = time;
+
+        for (std::size_t i = 0; i < m_particles.size(); ++i){
+            ParticlePtr& particle = m_particles[i];
+            glm::vec3 position = particle->getPosition();
+            position.y -= 2.0f * dt;
+            position.x += m_drift[i].x * dt;
+            position.z += m_drift[i].y * dt;
+
+            if (position.y < m_bottom){
+                position.x = m_center.x + m_horizontalOffset(m_randomEngine);
+                position.y = m_top;
+                position.z = m_center.z + m_horizontalOffset(m_randomEngine);
+            }
+
+            particle->setPosition(position);
+        }
+    }
+
+    std::vector<ParticlePtr> m_particles;
+    std::vector<glm::vec2> m_drift;
+    glm::vec3 m_center;
+    float m_bottom;
+    float m_top;
+    float m_lastTime;
+    std::mt19937 m_randomEngine;
+    std::uniform_real_distribution<float> m_horizontalOffset;
+};
 
 glm::vec3 readVec3(const json& j) {
     return {j.at(0).get<float>(),
@@ -187,6 +246,47 @@ void create_lights(Viewer& viewer, const std::vector<MeshData>& scene,
         
     }
     
+}
+
+void add_snowfall(Viewer& viewer)
+{
+    const glm::vec3 center = viewer.getCamera().getPosition();
+    const float horizontalRadius = 30.0f;
+    const float bottom = center.y - 5.0f;
+    const float top = center.y + 25.0f;
+    const std::size_t particleCount = 10000;
+
+    std::mt19937 randomEngine(std::random_device{}());
+    std::uniform_real_distribution<float> xzOffset(-horizontalRadius, horizontalRadius);
+    std::uniform_real_distribution<float> yOffset(bottom, top);
+    std::uniform_real_distribution<float> radius(0.005f, 0.03f);
+    std::uniform_real_distribution<float> drift(-0.2f, 0.2f);
+
+    std::vector<ParticlePtr> particles;
+    std::vector<glm::vec2> driftSpeeds;
+    particles.reserve(particleCount);
+    driftSpeeds.reserve(particleCount);
+    for (std::size_t i = 0; i < particleCount; ++i){
+        const glm::vec3 position(
+            center.x + xzOffset(randomEngine),
+            yOffset(randomEngine),
+            center.z + xzOffset(randomEngine));
+        particles.push_back(std::make_shared<Particle>(
+            position, glm::vec3(0.0f), 1.0f, radius(randomEngine)));
+        driftSpeeds.emplace_back(drift(randomEngine), drift(randomEngine));
+    }
+
+    ShaderProgramPtr snowShader = std::make_shared<ShaderProgram>(
+        "../../sfmlGraphicsPipeline/shaders/instancedVertex.glsl",
+        "../../sfmlGraphicsPipeline/shaders/snowFragment.glsl");
+    viewer.addShaderProgram(snowShader);
+
+    auto snowfall = std::make_shared<SnowfallRenderable>(
+        particles, driftSpeeds, center, horizontalRadius, bottom, top);
+    auto particleRenderer = std::make_shared<ParticleListRenderable>(
+        snowShader, particles, 6u, 8u);
+    HierarchicalRenderable::addChild(snowfall, particleRenderer);
+    viewer.addRenderable(snowfall);
 }
 
 
@@ -330,6 +430,7 @@ void initialize_scene( Viewer& viewer, std::vector<MeshData>& scene )
         }
     }
 
+    add_snowfall(viewer);
     create_lights(viewer, scene, flatShader, axisCorrection);
     viewer.startAnimation();
 
@@ -363,7 +464,7 @@ int main()
     glm::vec4 background_color(0.7,0.7,0.7,1);
     Viewer viewer(1280,720, background_color);
 
-    std::vector<MeshData> scene = open_Json("../../blender_files/snow.json");
+    std::vector<MeshData> scene = open_Json("../../blender_files/snow3.json");
     initialize_scene(viewer,scene);
 
     while( viewer.isRunning() )

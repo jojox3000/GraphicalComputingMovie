@@ -119,6 +119,12 @@ bool read_obj_with_materials(
         tinyobj::material_t tobj_mat = tobj_materials[i];
         glm::vec3 ambient(tobj_mat.ambient[0], tobj_mat.ambient[1], tobj_mat.ambient[2]);
         glm::vec3 diffuse(tobj_mat.diffuse[0], tobj_mat.diffuse[1], tobj_mat.diffuse[2]);
+        // Diffuse maps are not rendered by this loader, so keep map-only materials visible.
+        if (diffuse.x == 0.0f && diffuse.y == 0.0f && diffuse.z == 0.0f &&
+            !tobj_mat.diffuse_texname.empty())
+        {
+            diffuse = glm::vec3(0.8f);
+        }
         glm::vec3 specular(tobj_mat.specular[0], tobj_mat.specular[1], tobj_mat.specular[2]);
         float shininess = tobj_mat.shininess;
         float alpha = glm::clamp(tobj_mat.dissolve, 0.0f, 1.0f);
