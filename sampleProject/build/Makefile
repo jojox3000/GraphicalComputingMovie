@@ -162,58 +162,6 @@ depend:
 .PHONY : depend
 
 #=============================================================================
-# Target rules for targets named demo_cubemap_blurring
-
-# Build rule for target.
-demo_cubemap_blurring: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 demo_cubemap_blurring
-.PHONY : demo_cubemap_blurring
-
-# fast build rule for target.
-demo_cubemap_blurring/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_cubemap_blurring.dir/build.make CMakeFiles/demo_cubemap_blurring.dir/build
-.PHONY : demo_cubemap_blurring/fast
-
-#=============================================================================
-# Target rules for targets named demo_environment_lighting
-
-# Build rule for target.
-demo_environment_lighting: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 demo_environment_lighting
-.PHONY : demo_environment_lighting
-
-# fast build rule for target.
-demo_environment_lighting/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_environment_lighting.dir/build.make CMakeFiles/demo_environment_lighting.dir/build
-.PHONY : demo_environment_lighting/fast
-
-#=============================================================================
-# Target rules for targets named demo_moving_lights
-
-# Build rule for target.
-demo_moving_lights: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 demo_moving_lights
-.PHONY : demo_moving_lights
-
-# fast build rule for target.
-demo_moving_lights/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_moving_lights.dir/build.make CMakeFiles/demo_moving_lights.dir/build
-.PHONY : demo_moving_lights/fast
-
-#=============================================================================
-# Target rules for targets named demo_nonrigid
-
-# Build rule for target.
-demo_nonrigid: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 demo_nonrigid
-.PHONY : demo_nonrigid
-
-# fast build rule for target.
-demo_nonrigid/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_nonrigid.dir/build.make CMakeFiles/demo_nonrigid.dir/build
-.PHONY : demo_nonrigid/fast
-
-#=============================================================================
 # Target rules for targets named desert
 
 # Build rule for target.
@@ -238,97 +186,6 @@ meduse_building: cmake_check_build_system
 meduse_building/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/meduse_building.dir/build.make CMakeFiles/meduse_building.dir/build
 .PHONY : meduse_building/fast
-
-#=============================================================================
-# Target rules for targets named practical1
-
-# Build rule for target.
-practical1: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 practical1
-.PHONY : practical1
-
-# fast build rule for target.
-practical1/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical1.dir/build.make CMakeFiles/practical1.dir/build
-.PHONY : practical1/fast
-
-#=============================================================================
-# Target rules for targets named practical2
-
-# Build rule for target.
-practical2: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 practical2
-.PHONY : practical2
-
-# fast build rule for target.
-practical2/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical2.dir/build.make CMakeFiles/practical2.dir/build
-.PHONY : practical2/fast
-
-#=============================================================================
-# Target rules for targets named practical3
-
-# Build rule for target.
-practical3: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 practical3
-.PHONY : practical3
-
-# fast build rule for target.
-practical3/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical3.dir/build.make CMakeFiles/practical3.dir/build
-.PHONY : practical3/fast
-
-#=============================================================================
-# Target rules for targets named practical4
-
-# Build rule for target.
-practical4: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 practical4
-.PHONY : practical4
-
-# fast build rule for target.
-practical4/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical4.dir/build.make CMakeFiles/practical4.dir/build
-.PHONY : practical4/fast
-
-#=============================================================================
-# Target rules for targets named practical5
-
-# Build rule for target.
-practical5: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 practical5
-.PHONY : practical5
-
-# fast build rule for target.
-practical5/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical5.dir/build.make CMakeFiles/practical5.dir/build
-.PHONY : practical5/fast
-
-#=============================================================================
-# Target rules for targets named practical6
-
-# Build rule for target.
-practical6: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 practical6
-.PHONY : practical6
-
-# fast build rule for target.
-practical6/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical6.dir/build.make CMakeFiles/practical6.dir/build
-.PHONY : practical6/fast
-
-#=============================================================================
-# Target rules for targets named practical7
-
-# Build rule for target.
-practical7: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 practical7
-.PHONY : practical7
-
-# fast build rule for target.
-practical7/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical7.dir/build.make CMakeFiles/practical7.dir/build
-.PHONY : practical7/fast
 
 #=============================================================================
 # Target rules for targets named scene1
@@ -448,32 +305,6 @@ scene1_8/fast:
 .PHONY : scene1_8/fast
 
 #=============================================================================
-# Target rules for targets named scene1bis
-
-# Build rule for target.
-scene1bis: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 scene1bis
-.PHONY : scene1bis
-
-# fast build rule for target.
-scene1bis/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1bis.dir/build.make CMakeFiles/scene1bis.dir/build
-.PHONY : scene1bis/fast
-
-#=============================================================================
-# Target rules for targets named scene_test
-
-# Build rule for target.
-scene_test: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 scene_test
-.PHONY : scene_test
-
-# fast build rule for target.
-scene_test/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene_test.dir/build.make CMakeFiles/scene_test.dir/build
-.PHONY : scene_test/fast
-
-#=============================================================================
 # Target rules for targets named snow
 
 # Build rule for target.
@@ -487,6 +318,45 @@ snow/fast:
 .PHONY : snow/fast
 
 #=============================================================================
+# Target rules for targets named snow_1
+
+# Build rule for target.
+snow_1: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 snow_1
+.PHONY : snow_1
+
+# fast build rule for target.
+snow_1/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/snow_1.dir/build.make CMakeFiles/snow_1.dir/build
+.PHONY : snow_1/fast
+
+#=============================================================================
+# Target rules for targets named snow_2
+
+# Build rule for target.
+snow_2: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 snow_2
+.PHONY : snow_2
+
+# fast build rule for target.
+snow_2/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/snow_2.dir/build.make CMakeFiles/snow_2.dir/build
+.PHONY : snow_2/fast
+
+#=============================================================================
+# Target rules for targets named snow_3
+
+# Build rule for target.
+snow_3: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 snow_3
+.PHONY : snow_3
+
+# fast build rule for target.
+snow_3/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/snow_3.dir/build.make CMakeFiles/snow_3.dir/build
+.PHONY : snow_3/fast
+
+#=============================================================================
 # Target rules for targets named tinyobjloader
 
 # Build rule for target.
@@ -498,102 +368,6 @@ tinyobjloader: cmake_check_build_system
 tinyobjloader/fast:
 	$(MAKE) $(MAKESILENT) -f tinyobjloader/CMakeFiles/tinyobjloader.dir/build.make tinyobjloader/CMakeFiles/tinyobjloader.dir/build
 .PHONY : tinyobjloader/fast
-
-demo_cubemap_blurring.o: demo_cubemap_blurring.cpp.o
-.PHONY : demo_cubemap_blurring.o
-
-# target to build an object file
-demo_cubemap_blurring.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_cubemap_blurring.dir/build.make CMakeFiles/demo_cubemap_blurring.dir/demo_cubemap_blurring.cpp.o
-.PHONY : demo_cubemap_blurring.cpp.o
-
-demo_cubemap_blurring.i: demo_cubemap_blurring.cpp.i
-.PHONY : demo_cubemap_blurring.i
-
-# target to preprocess a source file
-demo_cubemap_blurring.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_cubemap_blurring.dir/build.make CMakeFiles/demo_cubemap_blurring.dir/demo_cubemap_blurring.cpp.i
-.PHONY : demo_cubemap_blurring.cpp.i
-
-demo_cubemap_blurring.s: demo_cubemap_blurring.cpp.s
-.PHONY : demo_cubemap_blurring.s
-
-# target to generate assembly for a file
-demo_cubemap_blurring.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_cubemap_blurring.dir/build.make CMakeFiles/demo_cubemap_blurring.dir/demo_cubemap_blurring.cpp.s
-.PHONY : demo_cubemap_blurring.cpp.s
-
-demo_environment_lighting.o: demo_environment_lighting.cpp.o
-.PHONY : demo_environment_lighting.o
-
-# target to build an object file
-demo_environment_lighting.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_environment_lighting.dir/build.make CMakeFiles/demo_environment_lighting.dir/demo_environment_lighting.cpp.o
-.PHONY : demo_environment_lighting.cpp.o
-
-demo_environment_lighting.i: demo_environment_lighting.cpp.i
-.PHONY : demo_environment_lighting.i
-
-# target to preprocess a source file
-demo_environment_lighting.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_environment_lighting.dir/build.make CMakeFiles/demo_environment_lighting.dir/demo_environment_lighting.cpp.i
-.PHONY : demo_environment_lighting.cpp.i
-
-demo_environment_lighting.s: demo_environment_lighting.cpp.s
-.PHONY : demo_environment_lighting.s
-
-# target to generate assembly for a file
-demo_environment_lighting.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_environment_lighting.dir/build.make CMakeFiles/demo_environment_lighting.dir/demo_environment_lighting.cpp.s
-.PHONY : demo_environment_lighting.cpp.s
-
-demo_moving_lights.o: demo_moving_lights.cpp.o
-.PHONY : demo_moving_lights.o
-
-# target to build an object file
-demo_moving_lights.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_moving_lights.dir/build.make CMakeFiles/demo_moving_lights.dir/demo_moving_lights.cpp.o
-.PHONY : demo_moving_lights.cpp.o
-
-demo_moving_lights.i: demo_moving_lights.cpp.i
-.PHONY : demo_moving_lights.i
-
-# target to preprocess a source file
-demo_moving_lights.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_moving_lights.dir/build.make CMakeFiles/demo_moving_lights.dir/demo_moving_lights.cpp.i
-.PHONY : demo_moving_lights.cpp.i
-
-demo_moving_lights.s: demo_moving_lights.cpp.s
-.PHONY : demo_moving_lights.s
-
-# target to generate assembly for a file
-demo_moving_lights.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_moving_lights.dir/build.make CMakeFiles/demo_moving_lights.dir/demo_moving_lights.cpp.s
-.PHONY : demo_moving_lights.cpp.s
-
-demo_nonrigid.o: demo_nonrigid.cpp.o
-.PHONY : demo_nonrigid.o
-
-# target to build an object file
-demo_nonrigid.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_nonrigid.dir/build.make CMakeFiles/demo_nonrigid.dir/demo_nonrigid.cpp.o
-.PHONY : demo_nonrigid.cpp.o
-
-demo_nonrigid.i: demo_nonrigid.cpp.i
-.PHONY : demo_nonrigid.i
-
-# target to preprocess a source file
-demo_nonrigid.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_nonrigid.dir/build.make CMakeFiles/demo_nonrigid.dir/demo_nonrigid.cpp.i
-.PHONY : demo_nonrigid.cpp.i
-
-demo_nonrigid.s: demo_nonrigid.cpp.s
-.PHONY : demo_nonrigid.s
-
-# target to generate assembly for a file
-demo_nonrigid.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_nonrigid.dir/build.make CMakeFiles/demo_nonrigid.dir/demo_nonrigid.cpp.s
-.PHONY : demo_nonrigid.cpp.s
 
 desert.o: desert.cpp.o
 .PHONY : desert.o
@@ -642,174 +416,6 @@ meduse_building.s: meduse_building.cpp.s
 meduse_building.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/meduse_building.dir/build.make CMakeFiles/meduse_building.dir/meduse_building.cpp.s
 .PHONY : meduse_building.cpp.s
-
-practical1.o: practical1.cpp.o
-.PHONY : practical1.o
-
-# target to build an object file
-practical1.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical1.dir/build.make CMakeFiles/practical1.dir/practical1.cpp.o
-.PHONY : practical1.cpp.o
-
-practical1.i: practical1.cpp.i
-.PHONY : practical1.i
-
-# target to preprocess a source file
-practical1.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical1.dir/build.make CMakeFiles/practical1.dir/practical1.cpp.i
-.PHONY : practical1.cpp.i
-
-practical1.s: practical1.cpp.s
-.PHONY : practical1.s
-
-# target to generate assembly for a file
-practical1.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical1.dir/build.make CMakeFiles/practical1.dir/practical1.cpp.s
-.PHONY : practical1.cpp.s
-
-practical2.o: practical2.cpp.o
-.PHONY : practical2.o
-
-# target to build an object file
-practical2.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical2.dir/build.make CMakeFiles/practical2.dir/practical2.cpp.o
-.PHONY : practical2.cpp.o
-
-practical2.i: practical2.cpp.i
-.PHONY : practical2.i
-
-# target to preprocess a source file
-practical2.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical2.dir/build.make CMakeFiles/practical2.dir/practical2.cpp.i
-.PHONY : practical2.cpp.i
-
-practical2.s: practical2.cpp.s
-.PHONY : practical2.s
-
-# target to generate assembly for a file
-practical2.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical2.dir/build.make CMakeFiles/practical2.dir/practical2.cpp.s
-.PHONY : practical2.cpp.s
-
-practical3.o: practical3.cpp.o
-.PHONY : practical3.o
-
-# target to build an object file
-practical3.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical3.dir/build.make CMakeFiles/practical3.dir/practical3.cpp.o
-.PHONY : practical3.cpp.o
-
-practical3.i: practical3.cpp.i
-.PHONY : practical3.i
-
-# target to preprocess a source file
-practical3.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical3.dir/build.make CMakeFiles/practical3.dir/practical3.cpp.i
-.PHONY : practical3.cpp.i
-
-practical3.s: practical3.cpp.s
-.PHONY : practical3.s
-
-# target to generate assembly for a file
-practical3.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical3.dir/build.make CMakeFiles/practical3.dir/practical3.cpp.s
-.PHONY : practical3.cpp.s
-
-practical4.o: practical4.cpp.o
-.PHONY : practical4.o
-
-# target to build an object file
-practical4.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical4.dir/build.make CMakeFiles/practical4.dir/practical4.cpp.o
-.PHONY : practical4.cpp.o
-
-practical4.i: practical4.cpp.i
-.PHONY : practical4.i
-
-# target to preprocess a source file
-practical4.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical4.dir/build.make CMakeFiles/practical4.dir/practical4.cpp.i
-.PHONY : practical4.cpp.i
-
-practical4.s: practical4.cpp.s
-.PHONY : practical4.s
-
-# target to generate assembly for a file
-practical4.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical4.dir/build.make CMakeFiles/practical4.dir/practical4.cpp.s
-.PHONY : practical4.cpp.s
-
-practical5.o: practical5.cpp.o
-.PHONY : practical5.o
-
-# target to build an object file
-practical5.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical5.dir/build.make CMakeFiles/practical5.dir/practical5.cpp.o
-.PHONY : practical5.cpp.o
-
-practical5.i: practical5.cpp.i
-.PHONY : practical5.i
-
-# target to preprocess a source file
-practical5.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical5.dir/build.make CMakeFiles/practical5.dir/practical5.cpp.i
-.PHONY : practical5.cpp.i
-
-practical5.s: practical5.cpp.s
-.PHONY : practical5.s
-
-# target to generate assembly for a file
-practical5.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical5.dir/build.make CMakeFiles/practical5.dir/practical5.cpp.s
-.PHONY : practical5.cpp.s
-
-practical6.o: practical6.cpp.o
-.PHONY : practical6.o
-
-# target to build an object file
-practical6.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical6.dir/build.make CMakeFiles/practical6.dir/practical6.cpp.o
-.PHONY : practical6.cpp.o
-
-practical6.i: practical6.cpp.i
-.PHONY : practical6.i
-
-# target to preprocess a source file
-practical6.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical6.dir/build.make CMakeFiles/practical6.dir/practical6.cpp.i
-.PHONY : practical6.cpp.i
-
-practical6.s: practical6.cpp.s
-.PHONY : practical6.s
-
-# target to generate assembly for a file
-practical6.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical6.dir/build.make CMakeFiles/practical6.dir/practical6.cpp.s
-.PHONY : practical6.cpp.s
-
-practical7.o: practical7.cpp.o
-.PHONY : practical7.o
-
-# target to build an object file
-practical7.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical7.dir/build.make CMakeFiles/practical7.dir/practical7.cpp.o
-.PHONY : practical7.cpp.o
-
-practical7.i: practical7.cpp.i
-.PHONY : practical7.i
-
-# target to preprocess a source file
-practical7.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical7.dir/build.make CMakeFiles/practical7.dir/practical7.cpp.i
-.PHONY : practical7.cpp.i
-
-practical7.s: practical7.cpp.s
-.PHONY : practical7.s
-
-# target to generate assembly for a file
-practical7.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical7.dir/build.make CMakeFiles/practical7.dir/practical7.cpp.s
-.PHONY : practical7.cpp.s
 
 scene1.o: scene1.cpp.o
 .PHONY : scene1.o
@@ -1027,54 +633,6 @@ scene1_8.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1_8.dir/build.make CMakeFiles/scene1_8.dir/scene1_8.cpp.s
 .PHONY : scene1_8.cpp.s
 
-scene1bis.o: scene1bis.cpp.o
-.PHONY : scene1bis.o
-
-# target to build an object file
-scene1bis.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1bis.dir/build.make CMakeFiles/scene1bis.dir/scene1bis.cpp.o
-.PHONY : scene1bis.cpp.o
-
-scene1bis.i: scene1bis.cpp.i
-.PHONY : scene1bis.i
-
-# target to preprocess a source file
-scene1bis.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1bis.dir/build.make CMakeFiles/scene1bis.dir/scene1bis.cpp.i
-.PHONY : scene1bis.cpp.i
-
-scene1bis.s: scene1bis.cpp.s
-.PHONY : scene1bis.s
-
-# target to generate assembly for a file
-scene1bis.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1bis.dir/build.make CMakeFiles/scene1bis.dir/scene1bis.cpp.s
-.PHONY : scene1bis.cpp.s
-
-scene_test.o: scene_test.cpp.o
-.PHONY : scene_test.o
-
-# target to build an object file
-scene_test.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene_test.dir/build.make CMakeFiles/scene_test.dir/scene_test.cpp.o
-.PHONY : scene_test.cpp.o
-
-scene_test.i: scene_test.cpp.i
-.PHONY : scene_test.i
-
-# target to preprocess a source file
-scene_test.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene_test.dir/build.make CMakeFiles/scene_test.dir/scene_test.cpp.i
-.PHONY : scene_test.cpp.i
-
-scene_test.s: scene_test.cpp.s
-.PHONY : scene_test.s
-
-# target to generate assembly for a file
-scene_test.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene_test.dir/build.make CMakeFiles/scene_test.dir/scene_test.cpp.s
-.PHONY : scene_test.cpp.s
-
 snow.o: snow.cpp.o
 .PHONY : snow.o
 
@@ -1099,6 +657,78 @@ snow.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/snow.dir/build.make CMakeFiles/snow.dir/snow.cpp.s
 .PHONY : snow.cpp.s
 
+snow_1.o: snow_1.cpp.o
+.PHONY : snow_1.o
+
+# target to build an object file
+snow_1.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/snow_1.dir/build.make CMakeFiles/snow_1.dir/snow_1.cpp.o
+.PHONY : snow_1.cpp.o
+
+snow_1.i: snow_1.cpp.i
+.PHONY : snow_1.i
+
+# target to preprocess a source file
+snow_1.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/snow_1.dir/build.make CMakeFiles/snow_1.dir/snow_1.cpp.i
+.PHONY : snow_1.cpp.i
+
+snow_1.s: snow_1.cpp.s
+.PHONY : snow_1.s
+
+# target to generate assembly for a file
+snow_1.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/snow_1.dir/build.make CMakeFiles/snow_1.dir/snow_1.cpp.s
+.PHONY : snow_1.cpp.s
+
+snow_2.o: snow_2.cpp.o
+.PHONY : snow_2.o
+
+# target to build an object file
+snow_2.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/snow_2.dir/build.make CMakeFiles/snow_2.dir/snow_2.cpp.o
+.PHONY : snow_2.cpp.o
+
+snow_2.i: snow_2.cpp.i
+.PHONY : snow_2.i
+
+# target to preprocess a source file
+snow_2.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/snow_2.dir/build.make CMakeFiles/snow_2.dir/snow_2.cpp.i
+.PHONY : snow_2.cpp.i
+
+snow_2.s: snow_2.cpp.s
+.PHONY : snow_2.s
+
+# target to generate assembly for a file
+snow_2.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/snow_2.dir/build.make CMakeFiles/snow_2.dir/snow_2.cpp.s
+.PHONY : snow_2.cpp.s
+
+snow_3.o: snow_3.cpp.o
+.PHONY : snow_3.o
+
+# target to build an object file
+snow_3.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/snow_3.dir/build.make CMakeFiles/snow_3.dir/snow_3.cpp.o
+.PHONY : snow_3.cpp.o
+
+snow_3.i: snow_3.cpp.i
+.PHONY : snow_3.i
+
+# target to preprocess a source file
+snow_3.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/snow_3.dir/build.make CMakeFiles/snow_3.dir/snow_3.cpp.i
+.PHONY : snow_3.cpp.i
+
+snow_3.s: snow_3.cpp.s
+.PHONY : snow_3.s
+
+# target to generate assembly for a file
+snow_3.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/snow_3.dir/build.make CMakeFiles/snow_3.dir/snow_3.cpp.s
+.PHONY : snow_3.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -1111,19 +741,8 @@ help:
 	@echo "... install/strip"
 	@echo "... list_install_components"
 	@echo "... rebuild_cache"
-	@echo "... demo_cubemap_blurring"
-	@echo "... demo_environment_lighting"
-	@echo "... demo_moving_lights"
-	@echo "... demo_nonrigid"
 	@echo "... desert"
 	@echo "... meduse_building"
-	@echo "... practical1"
-	@echo "... practical2"
-	@echo "... practical3"
-	@echo "... practical4"
-	@echo "... practical5"
-	@echo "... practical6"
-	@echo "... practical7"
 	@echo "... scene1"
 	@echo "... scene1_1"
 	@echo "... scene1_2"
@@ -1133,49 +752,17 @@ help:
 	@echo "... scene1_6"
 	@echo "... scene1_7"
 	@echo "... scene1_8"
-	@echo "... scene1bis"
-	@echo "... scene_test"
 	@echo "... snow"
+	@echo "... snow_1"
+	@echo "... snow_2"
+	@echo "... snow_3"
 	@echo "... tinyobjloader"
-	@echo "... demo_cubemap_blurring.o"
-	@echo "... demo_cubemap_blurring.i"
-	@echo "... demo_cubemap_blurring.s"
-	@echo "... demo_environment_lighting.o"
-	@echo "... demo_environment_lighting.i"
-	@echo "... demo_environment_lighting.s"
-	@echo "... demo_moving_lights.o"
-	@echo "... demo_moving_lights.i"
-	@echo "... demo_moving_lights.s"
-	@echo "... demo_nonrigid.o"
-	@echo "... demo_nonrigid.i"
-	@echo "... demo_nonrigid.s"
 	@echo "... desert.o"
 	@echo "... desert.i"
 	@echo "... desert.s"
 	@echo "... meduse_building.o"
 	@echo "... meduse_building.i"
 	@echo "... meduse_building.s"
-	@echo "... practical1.o"
-	@echo "... practical1.i"
-	@echo "... practical1.s"
-	@echo "... practical2.o"
-	@echo "... practical2.i"
-	@echo "... practical2.s"
-	@echo "... practical3.o"
-	@echo "... practical3.i"
-	@echo "... practical3.s"
-	@echo "... practical4.o"
-	@echo "... practical4.i"
-	@echo "... practical4.s"
-	@echo "... practical5.o"
-	@echo "... practical5.i"
-	@echo "... practical5.s"
-	@echo "... practical6.o"
-	@echo "... practical6.i"
-	@echo "... practical6.s"
-	@echo "... practical7.o"
-	@echo "... practical7.i"
-	@echo "... practical7.s"
 	@echo "... scene1.o"
 	@echo "... scene1.i"
 	@echo "... scene1.s"
@@ -1203,15 +790,18 @@ help:
 	@echo "... scene1_8.o"
 	@echo "... scene1_8.i"
 	@echo "... scene1_8.s"
-	@echo "... scene1bis.o"
-	@echo "... scene1bis.i"
-	@echo "... scene1bis.s"
-	@echo "... scene_test.o"
-	@echo "... scene_test.i"
-	@echo "... scene_test.s"
 	@echo "... snow.o"
 	@echo "... snow.i"
 	@echo "... snow.s"
+	@echo "... snow_1.o"
+	@echo "... snow_1.i"
+	@echo "... snow_1.s"
+	@echo "... snow_2.o"
+	@echo "... snow_2.i"
+	@echo "... snow_2.s"
+	@echo "... snow_3.o"
+	@echo "... snow_3.i"
+	@echo "... snow_3.s"
 .PHONY : help
 
 

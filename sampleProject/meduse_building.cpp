@@ -22,6 +22,7 @@
 #include <lighting/PointLightRenderable.hpp>
 #include <lighting/SpotLightRenderable.hpp>
 #include <FrameRenderable.hpp>
+#include <EmptyRenderable.hpp>
 
 
 // for convenience
@@ -56,16 +57,6 @@ struct MeshData{
     float fov_y = 0.0f, clip_start = 0.1f, clip_end = 100.0f;
 } ;
 
-class EmptyRenderable : public KeyframedHierarchicalRenderable
-{
-public:
-    explicit EmptyRenderable(const ShaderProgramPtr& shader)
-        : KeyframedHierarchicalRenderable(shader)
-    {}
-
-private:
-    void do_draw() override {}
-};
 
 
 glm::vec3 readVec3(const json& j) {

@@ -49,19 +49,8 @@ set(CMAKE_MAKEFILE_PRODUCTS
 
 # Dependency information for all targets:
 set(CMAKE_DEPEND_INFO_FILES
-  "CMakeFiles/demo_cubemap_blurring.dir/DependInfo.cmake"
-  "CMakeFiles/demo_environment_lighting.dir/DependInfo.cmake"
-  "CMakeFiles/demo_moving_lights.dir/DependInfo.cmake"
-  "CMakeFiles/demo_nonrigid.dir/DependInfo.cmake"
   "CMakeFiles/desert.dir/DependInfo.cmake"
   "CMakeFiles/meduse_building.dir/DependInfo.cmake"
-  "CMakeFiles/practical1.dir/DependInfo.cmake"
-  "CMakeFiles/practical2.dir/DependInfo.cmake"
-  "CMakeFiles/practical3.dir/DependInfo.cmake"
-  "CMakeFiles/practical4.dir/DependInfo.cmake"
-  "CMakeFiles/practical5.dir/DependInfo.cmake"
-  "CMakeFiles/practical6.dir/DependInfo.cmake"
-  "CMakeFiles/practical7.dir/DependInfo.cmake"
   "CMakeFiles/scene1.dir/DependInfo.cmake"
   "CMakeFiles/scene1_1.dir/DependInfo.cmake"
   "CMakeFiles/scene1_2.dir/DependInfo.cmake"
@@ -71,8 +60,9 @@ set(CMAKE_DEPEND_INFO_FILES
   "CMakeFiles/scene1_6.dir/DependInfo.cmake"
   "CMakeFiles/scene1_7.dir/DependInfo.cmake"
   "CMakeFiles/scene1_8.dir/DependInfo.cmake"
-  "CMakeFiles/scene1bis.dir/DependInfo.cmake"
-  "CMakeFiles/scene_test.dir/DependInfo.cmake"
   "CMakeFiles/snow.dir/DependInfo.cmake"
+  "CMakeFiles/snow_1.dir/DependInfo.cmake"
+  "CMakeFiles/snow_2.dir/DependInfo.cmake"
+  "CMakeFiles/snow_3.dir/DependInfo.cmake"
   "tinyobjloader/CMakeFiles/tinyobjloader.dir/DependInfo.cmake"
   )

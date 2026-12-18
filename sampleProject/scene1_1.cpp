@@ -287,7 +287,7 @@ void initialize_scene( Viewer& viewer, std::vector<MeshData>& scene )
             if (mesh.name == "clope") {
                 read_obj_with_materials(mesh.path, mtl_basepath, all_positions, all_normals, all_texcoords, materials);
 
-                // Conversion Blender (Z-up) -> OpenGL (Y-up), comme pour le reste
+                // Conversion Blender (Z-up) -> OpenGL (Y-up)
                 glm::vec3 startPos = axisCorrection * mesh.translation;
                 glm::quat startRot = axisCorrection * mesh.rotation;
 
@@ -306,7 +306,7 @@ void initialize_scene( Viewer& viewer, std::vector<MeshData>& scene )
                 }
                 HierarchicalRenderable::addChild(systemRenderable, clope);
                 MeshMap[mesh.name] = clope;
-                continue;   // pas de MeshMap, pas de keyframes pour la clope
+                continue;   
             }
 
             // Create mesh

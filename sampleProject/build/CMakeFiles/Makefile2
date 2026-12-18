@@ -63,19 +63,8 @@ CMAKE_BINARY_DIR = /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sam
 # Directory level rules for the build root directory
 
 # The main recursive "all" target.
-all: CMakeFiles/demo_cubemap_blurring.dir/all
-all: CMakeFiles/demo_environment_lighting.dir/all
-all: CMakeFiles/demo_moving_lights.dir/all
-all: CMakeFiles/demo_nonrigid.dir/all
 all: CMakeFiles/desert.dir/all
 all: CMakeFiles/meduse_building.dir/all
-all: CMakeFiles/practical1.dir/all
-all: CMakeFiles/practical2.dir/all
-all: CMakeFiles/practical3.dir/all
-all: CMakeFiles/practical4.dir/all
-all: CMakeFiles/practical5.dir/all
-all: CMakeFiles/practical6.dir/all
-all: CMakeFiles/practical7.dir/all
 all: CMakeFiles/scene1.dir/all
 all: CMakeFiles/scene1_1.dir/all
 all: CMakeFiles/scene1_2.dir/all
@@ -85,9 +74,10 @@ all: CMakeFiles/scene1_5.dir/all
 all: CMakeFiles/scene1_6.dir/all
 all: CMakeFiles/scene1_7.dir/all
 all: CMakeFiles/scene1_8.dir/all
-all: CMakeFiles/scene1bis.dir/all
-all: CMakeFiles/scene_test.dir/all
 all: CMakeFiles/snow.dir/all
+all: CMakeFiles/snow_1.dir/all
+all: CMakeFiles/snow_2.dir/all
+all: CMakeFiles/snow_3.dir/all
 all: tinyobjloader/all
 .PHONY : all
 
@@ -96,19 +86,8 @@ preinstall: tinyobjloader/preinstall
 .PHONY : preinstall
 
 # The main recursive "clean" target.
-clean: CMakeFiles/demo_cubemap_blurring.dir/clean
-clean: CMakeFiles/demo_environment_lighting.dir/clean
-clean: CMakeFiles/demo_moving_lights.dir/clean
-clean: CMakeFiles/demo_nonrigid.dir/clean
 clean: CMakeFiles/desert.dir/clean
 clean: CMakeFiles/meduse_building.dir/clean
-clean: CMakeFiles/practical1.dir/clean
-clean: CMakeFiles/practical2.dir/clean
-clean: CMakeFiles/practical3.dir/clean
-clean: CMakeFiles/practical4.dir/clean
-clean: CMakeFiles/practical5.dir/clean
-clean: CMakeFiles/practical6.dir/clean
-clean: CMakeFiles/practical7.dir/clean
 clean: CMakeFiles/scene1.dir/clean
 clean: CMakeFiles/scene1_1.dir/clean
 clean: CMakeFiles/scene1_2.dir/clean
@@ -118,9 +97,10 @@ clean: CMakeFiles/scene1_5.dir/clean
 clean: CMakeFiles/scene1_6.dir/clean
 clean: CMakeFiles/scene1_7.dir/clean
 clean: CMakeFiles/scene1_8.dir/clean
-clean: CMakeFiles/scene1bis.dir/clean
-clean: CMakeFiles/scene_test.dir/clean
 clean: CMakeFiles/snow.dir/clean
+clean: CMakeFiles/snow_1.dir/clean
+clean: CMakeFiles/snow_2.dir/clean
+clean: CMakeFiles/snow_3.dir/clean
 clean: tinyobjloader/clean
 .PHONY : clean
 
@@ -140,117 +120,13 @@ tinyobjloader/clean: tinyobjloader/CMakeFiles/tinyobjloader.dir/clean
 .PHONY : tinyobjloader/clean
 
 #=============================================================================
-# Target rules for target CMakeFiles/demo_cubemap_blurring.dir
-
-# All Build rule for target.
-CMakeFiles/demo_cubemap_blurring.dir/all: tinyobjloader/CMakeFiles/tinyobjloader.dir/all
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_cubemap_blurring.dir/build.make CMakeFiles/demo_cubemap_blurring.dir/depend
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_cubemap_blurring.dir/build.make CMakeFiles/demo_cubemap_blurring.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles --progress-num=1,2 "Built target demo_cubemap_blurring"
-.PHONY : CMakeFiles/demo_cubemap_blurring.dir/all
-
-# Build rule for subdir invocation for target.
-CMakeFiles/demo_cubemap_blurring.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles 4
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/demo_cubemap_blurring.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles 0
-.PHONY : CMakeFiles/demo_cubemap_blurring.dir/rule
-
-# Convenience name for target.
-demo_cubemap_blurring: CMakeFiles/demo_cubemap_blurring.dir/rule
-.PHONY : demo_cubemap_blurring
-
-# clean rule for target.
-CMakeFiles/demo_cubemap_blurring.dir/clean:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_cubemap_blurring.dir/build.make CMakeFiles/demo_cubemap_blurring.dir/clean
-.PHONY : CMakeFiles/demo_cubemap_blurring.dir/clean
-
-#=============================================================================
-# Target rules for target CMakeFiles/demo_environment_lighting.dir
-
-# All Build rule for target.
-CMakeFiles/demo_environment_lighting.dir/all: tinyobjloader/CMakeFiles/tinyobjloader.dir/all
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_environment_lighting.dir/build.make CMakeFiles/demo_environment_lighting.dir/depend
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_environment_lighting.dir/build.make CMakeFiles/demo_environment_lighting.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles --progress-num=3,4 "Built target demo_environment_lighting"
-.PHONY : CMakeFiles/demo_environment_lighting.dir/all
-
-# Build rule for subdir invocation for target.
-CMakeFiles/demo_environment_lighting.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles 4
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/demo_environment_lighting.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles 0
-.PHONY : CMakeFiles/demo_environment_lighting.dir/rule
-
-# Convenience name for target.
-demo_environment_lighting: CMakeFiles/demo_environment_lighting.dir/rule
-.PHONY : demo_environment_lighting
-
-# clean rule for target.
-CMakeFiles/demo_environment_lighting.dir/clean:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_environment_lighting.dir/build.make CMakeFiles/demo_environment_lighting.dir/clean
-.PHONY : CMakeFiles/demo_environment_lighting.dir/clean
-
-#=============================================================================
-# Target rules for target CMakeFiles/demo_moving_lights.dir
-
-# All Build rule for target.
-CMakeFiles/demo_moving_lights.dir/all: tinyobjloader/CMakeFiles/tinyobjloader.dir/all
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_moving_lights.dir/build.make CMakeFiles/demo_moving_lights.dir/depend
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_moving_lights.dir/build.make CMakeFiles/demo_moving_lights.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles --progress-num=5,6 "Built target demo_moving_lights"
-.PHONY : CMakeFiles/demo_moving_lights.dir/all
-
-# Build rule for subdir invocation for target.
-CMakeFiles/demo_moving_lights.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles 4
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/demo_moving_lights.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles 0
-.PHONY : CMakeFiles/demo_moving_lights.dir/rule
-
-# Convenience name for target.
-demo_moving_lights: CMakeFiles/demo_moving_lights.dir/rule
-.PHONY : demo_moving_lights
-
-# clean rule for target.
-CMakeFiles/demo_moving_lights.dir/clean:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_moving_lights.dir/build.make CMakeFiles/demo_moving_lights.dir/clean
-.PHONY : CMakeFiles/demo_moving_lights.dir/clean
-
-#=============================================================================
-# Target rules for target CMakeFiles/demo_nonrigid.dir
-
-# All Build rule for target.
-CMakeFiles/demo_nonrigid.dir/all: tinyobjloader/CMakeFiles/tinyobjloader.dir/all
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_nonrigid.dir/build.make CMakeFiles/demo_nonrigid.dir/depend
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_nonrigid.dir/build.make CMakeFiles/demo_nonrigid.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles --progress-num=7,8 "Built target demo_nonrigid"
-.PHONY : CMakeFiles/demo_nonrigid.dir/all
-
-# Build rule for subdir invocation for target.
-CMakeFiles/demo_nonrigid.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles 4
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/demo_nonrigid.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles 0
-.PHONY : CMakeFiles/demo_nonrigid.dir/rule
-
-# Convenience name for target.
-demo_nonrigid: CMakeFiles/demo_nonrigid.dir/rule
-.PHONY : demo_nonrigid
-
-# clean rule for target.
-CMakeFiles/demo_nonrigid.dir/clean:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_nonrigid.dir/build.make CMakeFiles/demo_nonrigid.dir/clean
-.PHONY : CMakeFiles/demo_nonrigid.dir/clean
-
-#=============================================================================
 # Target rules for target CMakeFiles/desert.dir
 
 # All Build rule for target.
 CMakeFiles/desert.dir/all: tinyobjloader/CMakeFiles/tinyobjloader.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/desert.dir/build.make CMakeFiles/desert.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/desert.dir/build.make CMakeFiles/desert.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles --progress-num=9,10 "Built target desert"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles --progress-num=1,2 "Built target desert"
 .PHONY : CMakeFiles/desert.dir/all
 
 # Build rule for subdir invocation for target.
@@ -276,7 +152,7 @@ CMakeFiles/desert.dir/clean:
 CMakeFiles/meduse_building.dir/all: tinyobjloader/CMakeFiles/tinyobjloader.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/meduse_building.dir/build.make CMakeFiles/meduse_building.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/meduse_building.dir/build.make CMakeFiles/meduse_building.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles --progress-num=11,12 "Built target meduse_building"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles --progress-num=3,4 "Built target meduse_building"
 .PHONY : CMakeFiles/meduse_building.dir/all
 
 # Build rule for subdir invocation for target.
@@ -296,195 +172,13 @@ CMakeFiles/meduse_building.dir/clean:
 .PHONY : CMakeFiles/meduse_building.dir/clean
 
 #=============================================================================
-# Target rules for target CMakeFiles/practical1.dir
-
-# All Build rule for target.
-CMakeFiles/practical1.dir/all: tinyobjloader/CMakeFiles/tinyobjloader.dir/all
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical1.dir/build.make CMakeFiles/practical1.dir/depend
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical1.dir/build.make CMakeFiles/practical1.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles --progress-num=13,14 "Built target practical1"
-.PHONY : CMakeFiles/practical1.dir/all
-
-# Build rule for subdir invocation for target.
-CMakeFiles/practical1.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles 4
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/practical1.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles 0
-.PHONY : CMakeFiles/practical1.dir/rule
-
-# Convenience name for target.
-practical1: CMakeFiles/practical1.dir/rule
-.PHONY : practical1
-
-# clean rule for target.
-CMakeFiles/practical1.dir/clean:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical1.dir/build.make CMakeFiles/practical1.dir/clean
-.PHONY : CMakeFiles/practical1.dir/clean
-
-#=============================================================================
-# Target rules for target CMakeFiles/practical2.dir
-
-# All Build rule for target.
-CMakeFiles/practical2.dir/all: tinyobjloader/CMakeFiles/tinyobjloader.dir/all
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical2.dir/build.make CMakeFiles/practical2.dir/depend
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical2.dir/build.make CMakeFiles/practical2.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles --progress-num=15,16 "Built target practical2"
-.PHONY : CMakeFiles/practical2.dir/all
-
-# Build rule for subdir invocation for target.
-CMakeFiles/practical2.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles 4
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/practical2.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles 0
-.PHONY : CMakeFiles/practical2.dir/rule
-
-# Convenience name for target.
-practical2: CMakeFiles/practical2.dir/rule
-.PHONY : practical2
-
-# clean rule for target.
-CMakeFiles/practical2.dir/clean:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical2.dir/build.make CMakeFiles/practical2.dir/clean
-.PHONY : CMakeFiles/practical2.dir/clean
-
-#=============================================================================
-# Target rules for target CMakeFiles/practical3.dir
-
-# All Build rule for target.
-CMakeFiles/practical3.dir/all: tinyobjloader/CMakeFiles/tinyobjloader.dir/all
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical3.dir/build.make CMakeFiles/practical3.dir/depend
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical3.dir/build.make CMakeFiles/practical3.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles --progress-num=17,18 "Built target practical3"
-.PHONY : CMakeFiles/practical3.dir/all
-
-# Build rule for subdir invocation for target.
-CMakeFiles/practical3.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles 4
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/practical3.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles 0
-.PHONY : CMakeFiles/practical3.dir/rule
-
-# Convenience name for target.
-practical3: CMakeFiles/practical3.dir/rule
-.PHONY : practical3
-
-# clean rule for target.
-CMakeFiles/practical3.dir/clean:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical3.dir/build.make CMakeFiles/practical3.dir/clean
-.PHONY : CMakeFiles/practical3.dir/clean
-
-#=============================================================================
-# Target rules for target CMakeFiles/practical4.dir
-
-# All Build rule for target.
-CMakeFiles/practical4.dir/all: tinyobjloader/CMakeFiles/tinyobjloader.dir/all
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical4.dir/build.make CMakeFiles/practical4.dir/depend
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical4.dir/build.make CMakeFiles/practical4.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles --progress-num=19,20 "Built target practical4"
-.PHONY : CMakeFiles/practical4.dir/all
-
-# Build rule for subdir invocation for target.
-CMakeFiles/practical4.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles 4
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/practical4.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles 0
-.PHONY : CMakeFiles/practical4.dir/rule
-
-# Convenience name for target.
-practical4: CMakeFiles/practical4.dir/rule
-.PHONY : practical4
-
-# clean rule for target.
-CMakeFiles/practical4.dir/clean:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical4.dir/build.make CMakeFiles/practical4.dir/clean
-.PHONY : CMakeFiles/practical4.dir/clean
-
-#=============================================================================
-# Target rules for target CMakeFiles/practical5.dir
-
-# All Build rule for target.
-CMakeFiles/practical5.dir/all: tinyobjloader/CMakeFiles/tinyobjloader.dir/all
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical5.dir/build.make CMakeFiles/practical5.dir/depend
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical5.dir/build.make CMakeFiles/practical5.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles --progress-num=21,22 "Built target practical5"
-.PHONY : CMakeFiles/practical5.dir/all
-
-# Build rule for subdir invocation for target.
-CMakeFiles/practical5.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles 4
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/practical5.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles 0
-.PHONY : CMakeFiles/practical5.dir/rule
-
-# Convenience name for target.
-practical5: CMakeFiles/practical5.dir/rule
-.PHONY : practical5
-
-# clean rule for target.
-CMakeFiles/practical5.dir/clean:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical5.dir/build.make CMakeFiles/practical5.dir/clean
-.PHONY : CMakeFiles/practical5.dir/clean
-
-#=============================================================================
-# Target rules for target CMakeFiles/practical6.dir
-
-# All Build rule for target.
-CMakeFiles/practical6.dir/all: tinyobjloader/CMakeFiles/tinyobjloader.dir/all
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical6.dir/build.make CMakeFiles/practical6.dir/depend
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical6.dir/build.make CMakeFiles/practical6.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles --progress-num=23,24 "Built target practical6"
-.PHONY : CMakeFiles/practical6.dir/all
-
-# Build rule for subdir invocation for target.
-CMakeFiles/practical6.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles 4
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/practical6.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles 0
-.PHONY : CMakeFiles/practical6.dir/rule
-
-# Convenience name for target.
-practical6: CMakeFiles/practical6.dir/rule
-.PHONY : practical6
-
-# clean rule for target.
-CMakeFiles/practical6.dir/clean:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical6.dir/build.make CMakeFiles/practical6.dir/clean
-.PHONY : CMakeFiles/practical6.dir/clean
-
-#=============================================================================
-# Target rules for target CMakeFiles/practical7.dir
-
-# All Build rule for target.
-CMakeFiles/practical7.dir/all: tinyobjloader/CMakeFiles/tinyobjloader.dir/all
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical7.dir/build.make CMakeFiles/practical7.dir/depend
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical7.dir/build.make CMakeFiles/practical7.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles --progress-num=25,26 "Built target practical7"
-.PHONY : CMakeFiles/practical7.dir/all
-
-# Build rule for subdir invocation for target.
-CMakeFiles/practical7.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles 4
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/practical7.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles 0
-.PHONY : CMakeFiles/practical7.dir/rule
-
-# Convenience name for target.
-practical7: CMakeFiles/practical7.dir/rule
-.PHONY : practical7
-
-# clean rule for target.
-CMakeFiles/practical7.dir/clean:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/practical7.dir/build.make CMakeFiles/practical7.dir/clean
-.PHONY : CMakeFiles/practical7.dir/clean
-
-#=============================================================================
 # Target rules for target CMakeFiles/scene1.dir
 
 # All Build rule for target.
 CMakeFiles/scene1.dir/all: tinyobjloader/CMakeFiles/tinyobjloader.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1.dir/build.make CMakeFiles/scene1.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1.dir/build.make CMakeFiles/scene1.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles --progress-num=27,28 "Built target scene1"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles --progress-num=5,6 "Built target scene1"
 .PHONY : CMakeFiles/scene1.dir/all
 
 # Build rule for subdir invocation for target.
@@ -510,7 +204,7 @@ CMakeFiles/scene1.dir/clean:
 CMakeFiles/scene1_1.dir/all: tinyobjloader/CMakeFiles/tinyobjloader.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1_1.dir/build.make CMakeFiles/scene1_1.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1_1.dir/build.make CMakeFiles/scene1_1.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles --progress-num=29,30 "Built target scene1_1"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles --progress-num=7,8 "Built target scene1_1"
 .PHONY : CMakeFiles/scene1_1.dir/all
 
 # Build rule for subdir invocation for target.
@@ -536,7 +230,7 @@ CMakeFiles/scene1_1.dir/clean:
 CMakeFiles/scene1_2.dir/all: tinyobjloader/CMakeFiles/tinyobjloader.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1_2.dir/build.make CMakeFiles/scene1_2.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1_2.dir/build.make CMakeFiles/scene1_2.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles --progress-num=31,32 "Built target scene1_2"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles --progress-num=9,10 "Built target scene1_2"
 .PHONY : CMakeFiles/scene1_2.dir/all
 
 # Build rule for subdir invocation for target.
@@ -562,7 +256,7 @@ CMakeFiles/scene1_2.dir/clean:
 CMakeFiles/scene1_3.dir/all: tinyobjloader/CMakeFiles/tinyobjloader.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1_3.dir/build.make CMakeFiles/scene1_3.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1_3.dir/build.make CMakeFiles/scene1_3.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles --progress-num=33,34 "Built target scene1_3"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles --progress-num=11,12 "Built target scene1_3"
 .PHONY : CMakeFiles/scene1_3.dir/all
 
 # Build rule for subdir invocation for target.
@@ -588,7 +282,7 @@ CMakeFiles/scene1_3.dir/clean:
 CMakeFiles/scene1_4.dir/all: tinyobjloader/CMakeFiles/tinyobjloader.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1_4.dir/build.make CMakeFiles/scene1_4.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1_4.dir/build.make CMakeFiles/scene1_4.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles --progress-num=35,36 "Built target scene1_4"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles --progress-num=13,14 "Built target scene1_4"
 .PHONY : CMakeFiles/scene1_4.dir/all
 
 # Build rule for subdir invocation for target.
@@ -614,7 +308,7 @@ CMakeFiles/scene1_4.dir/clean:
 CMakeFiles/scene1_5.dir/all: tinyobjloader/CMakeFiles/tinyobjloader.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1_5.dir/build.make CMakeFiles/scene1_5.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1_5.dir/build.make CMakeFiles/scene1_5.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles --progress-num=37,38 "Built target scene1_5"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles --progress-num=15,16 "Built target scene1_5"
 .PHONY : CMakeFiles/scene1_5.dir/all
 
 # Build rule for subdir invocation for target.
@@ -640,7 +334,7 @@ CMakeFiles/scene1_5.dir/clean:
 CMakeFiles/scene1_6.dir/all: tinyobjloader/CMakeFiles/tinyobjloader.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1_6.dir/build.make CMakeFiles/scene1_6.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1_6.dir/build.make CMakeFiles/scene1_6.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles --progress-num=39,40 "Built target scene1_6"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles --progress-num=17,18 "Built target scene1_6"
 .PHONY : CMakeFiles/scene1_6.dir/all
 
 # Build rule for subdir invocation for target.
@@ -666,7 +360,7 @@ CMakeFiles/scene1_6.dir/clean:
 CMakeFiles/scene1_7.dir/all: tinyobjloader/CMakeFiles/tinyobjloader.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1_7.dir/build.make CMakeFiles/scene1_7.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1_7.dir/build.make CMakeFiles/scene1_7.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles --progress-num=41,42 "Built target scene1_7"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles --progress-num=19,20 "Built target scene1_7"
 .PHONY : CMakeFiles/scene1_7.dir/all
 
 # Build rule for subdir invocation for target.
@@ -692,7 +386,7 @@ CMakeFiles/scene1_7.dir/clean:
 CMakeFiles/scene1_8.dir/all: tinyobjloader/CMakeFiles/tinyobjloader.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1_8.dir/build.make CMakeFiles/scene1_8.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1_8.dir/build.make CMakeFiles/scene1_8.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles --progress-num=43,44 "Built target scene1_8"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles --progress-num=21,22 "Built target scene1_8"
 .PHONY : CMakeFiles/scene1_8.dir/all
 
 # Build rule for subdir invocation for target.
@@ -712,65 +406,13 @@ CMakeFiles/scene1_8.dir/clean:
 .PHONY : CMakeFiles/scene1_8.dir/clean
 
 #=============================================================================
-# Target rules for target CMakeFiles/scene1bis.dir
-
-# All Build rule for target.
-CMakeFiles/scene1bis.dir/all: tinyobjloader/CMakeFiles/tinyobjloader.dir/all
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1bis.dir/build.make CMakeFiles/scene1bis.dir/depend
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1bis.dir/build.make CMakeFiles/scene1bis.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles --progress-num=45,46 "Built target scene1bis"
-.PHONY : CMakeFiles/scene1bis.dir/all
-
-# Build rule for subdir invocation for target.
-CMakeFiles/scene1bis.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles 4
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/scene1bis.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles 0
-.PHONY : CMakeFiles/scene1bis.dir/rule
-
-# Convenience name for target.
-scene1bis: CMakeFiles/scene1bis.dir/rule
-.PHONY : scene1bis
-
-# clean rule for target.
-CMakeFiles/scene1bis.dir/clean:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene1bis.dir/build.make CMakeFiles/scene1bis.dir/clean
-.PHONY : CMakeFiles/scene1bis.dir/clean
-
-#=============================================================================
-# Target rules for target CMakeFiles/scene_test.dir
-
-# All Build rule for target.
-CMakeFiles/scene_test.dir/all: tinyobjloader/CMakeFiles/tinyobjloader.dir/all
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene_test.dir/build.make CMakeFiles/scene_test.dir/depend
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene_test.dir/build.make CMakeFiles/scene_test.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles --progress-num=47,48 "Built target scene_test"
-.PHONY : CMakeFiles/scene_test.dir/all
-
-# Build rule for subdir invocation for target.
-CMakeFiles/scene_test.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles 4
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/scene_test.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles 0
-.PHONY : CMakeFiles/scene_test.dir/rule
-
-# Convenience name for target.
-scene_test: CMakeFiles/scene_test.dir/rule
-.PHONY : scene_test
-
-# clean rule for target.
-CMakeFiles/scene_test.dir/clean:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/scene_test.dir/build.make CMakeFiles/scene_test.dir/clean
-.PHONY : CMakeFiles/scene_test.dir/clean
-
-#=============================================================================
 # Target rules for target CMakeFiles/snow.dir
 
 # All Build rule for target.
 CMakeFiles/snow.dir/all: tinyobjloader/CMakeFiles/tinyobjloader.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/snow.dir/build.make CMakeFiles/snow.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/snow.dir/build.make CMakeFiles/snow.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles --progress-num=49,50 "Built target snow"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles --progress-num=23,24 "Built target snow"
 .PHONY : CMakeFiles/snow.dir/all
 
 # Build rule for subdir invocation for target.
@@ -790,13 +432,91 @@ CMakeFiles/snow.dir/clean:
 .PHONY : CMakeFiles/snow.dir/clean
 
 #=============================================================================
+# Target rules for target CMakeFiles/snow_1.dir
+
+# All Build rule for target.
+CMakeFiles/snow_1.dir/all: tinyobjloader/CMakeFiles/tinyobjloader.dir/all
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/snow_1.dir/build.make CMakeFiles/snow_1.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/snow_1.dir/build.make CMakeFiles/snow_1.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles --progress-num=25,26 "Built target snow_1"
+.PHONY : CMakeFiles/snow_1.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/snow_1.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles 4
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/snow_1.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles 0
+.PHONY : CMakeFiles/snow_1.dir/rule
+
+# Convenience name for target.
+snow_1: CMakeFiles/snow_1.dir/rule
+.PHONY : snow_1
+
+# clean rule for target.
+CMakeFiles/snow_1.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/snow_1.dir/build.make CMakeFiles/snow_1.dir/clean
+.PHONY : CMakeFiles/snow_1.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/snow_2.dir
+
+# All Build rule for target.
+CMakeFiles/snow_2.dir/all: tinyobjloader/CMakeFiles/tinyobjloader.dir/all
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/snow_2.dir/build.make CMakeFiles/snow_2.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/snow_2.dir/build.make CMakeFiles/snow_2.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles --progress-num=27,28 "Built target snow_2"
+.PHONY : CMakeFiles/snow_2.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/snow_2.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles 4
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/snow_2.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles 0
+.PHONY : CMakeFiles/snow_2.dir/rule
+
+# Convenience name for target.
+snow_2: CMakeFiles/snow_2.dir/rule
+.PHONY : snow_2
+
+# clean rule for target.
+CMakeFiles/snow_2.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/snow_2.dir/build.make CMakeFiles/snow_2.dir/clean
+.PHONY : CMakeFiles/snow_2.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/snow_3.dir
+
+# All Build rule for target.
+CMakeFiles/snow_3.dir/all: tinyobjloader/CMakeFiles/tinyobjloader.dir/all
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/snow_3.dir/build.make CMakeFiles/snow_3.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/snow_3.dir/build.make CMakeFiles/snow_3.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles --progress-num=29,30 "Built target snow_3"
+.PHONY : CMakeFiles/snow_3.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/snow_3.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles 4
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/snow_3.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles 0
+.PHONY : CMakeFiles/snow_3.dir/rule
+
+# Convenience name for target.
+snow_3: CMakeFiles/snow_3.dir/rule
+.PHONY : snow_3
+
+# clean rule for target.
+CMakeFiles/snow_3.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/snow_3.dir/build.make CMakeFiles/snow_3.dir/clean
+.PHONY : CMakeFiles/snow_3.dir/clean
+
+#=============================================================================
 # Target rules for target tinyobjloader/CMakeFiles/tinyobjloader.dir
 
 # All Build rule for target.
 tinyobjloader/CMakeFiles/tinyobjloader.dir/all:
 	$(MAKE) $(MAKESILENT) -f tinyobjloader/CMakeFiles/tinyobjloader.dir/build.make tinyobjloader/CMakeFiles/tinyobjloader.dir/depend
 	$(MAKE) $(MAKESILENT) -f tinyobjloader/CMakeFiles/tinyobjloader.dir/build.make tinyobjloader/CMakeFiles/tinyobjloader.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles --progress-num=51,52 "Built target tinyobjloader"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/teliau/Documents/INSA/S7/IG/GraphicalComputingMovie/sampleProject/build/CMakeFiles --progress-num=31,32 "Built target tinyobjloader"
 .PHONY : tinyobjloader/CMakeFiles/tinyobjloader.dir/all
 
 # Build rule for subdir invocation for target.
