@@ -1,10 +1,10 @@
-# Blender 5.3.1 MTL File: 'scene1.5.blend'
+# Blender 5.3.1 MTL File: 'desert.blend'
 # www.blender.org
 
-newmtl Ground.001
-Ns 390.625000
+newmtl red.001
+Ns 250.000000
 Ka 1.000000 1.000000 1.000000
-Kd 0.011357 0.006043 0.024747
+Kd 0.802964 0.045560 0.016856
 Ks 0.500000 0.500000 0.500000
 Ke 0.000000 0.000000 0.000000
 Ni 1.500000
