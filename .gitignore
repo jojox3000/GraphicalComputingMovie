@@ -9,7 +9,8 @@
 
 # Build directories #
 #####################
-build/
+sampleProject/build/
+sfmlGraphicsPipeline/build/
 
 # Blender backup files #
 ########################
